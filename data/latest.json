@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28 03:38:41",
-  "title": "2026-11-28 全球市场金融资讯日报",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29 02:44:30",
+  "title": "2026-11-29 全球市场金融资讯日报",
   "market_overview": [
     {
       "symbol": "000001.SS",
@@ -143,7 +143,81 @@
       "change_1d": -2.99
     }
   },
-  "top5": [],
+  "top5": [
+    {
+      "rank": 1,
+      "title": "OpenAI大战苹果 商业秘密纠纷进一步升级",
+      "summary": "大家好啊，简单关注一下OpenAI跟苹果两大公司的AI之战。OpenAI与苹果公司之间的商业秘密纠纷正在进一步升级。OpenAI指控苹果破坏其供应商合作关系，并利用不公平的雇佣协议阻止人才跳槽，试图限制OpenAI获取优秀人才。周五，OpenAI在美国加利福尼亚州圣何塞联邦法院针对苹果提起反诉，正式提出上述指控。",
+      "time": "2026-11-29 00:00:46",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202611283942411594.html",
+      "related_symbols": [
+        "AAPL"
+      ],
+      "related_names": [
+        "苹果"
+      ],
+      "score": 5.38,
+      "verified": true
+    },
+    {
+      "rank": 2,
+      "title": "摩根大通最新发声！亚洲股市将迎上行周期年",
+      "summary": "【亚洲股市将迎上行周期年！摩根大通最新发声！】近日，摩根大通多个团队发布最新观点。摩根大通亚洲股票策略主管Rajiv Batra认为，2027年亚洲股市有望再迎上行周期年，AI超级周期仍在延续，但利率长期高企带来风险。中国股票策略师张晓宁在2027年A股股票策略展望中，建议以均衡配置进入2027年，采用杠铃策略，增长端聚焦估值合理的国内AI供应链和医疗保健创新公司。",
+      "time": "2026-11-29 00:03:21",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202611283942410885.html",
+      "related_symbols": [
+        "JPM"
+      ],
+      "related_names": [
+        "摩根大通"
+      ],
+      "score": 6.38,
+      "verified": true
+    },
+    {
+      "rank": 3,
+      "title": "苏州光通信产业基地二期启动 项目预计总投资150亿元",
+      "summary": "11月28日，苏州光通信产业基地二期启动活动在苏州工业园区举行。今年4月，总投资50亿元的苏州光通信产业基地项目落户苏州工业园区，目前已建成投用，今年将实现新增产值超150亿元。今天启动的基地二期，计划总投资150亿元，将进一步拓展产业承载空间，聚焦光通信、光传感、光计算等细分赛道，落地一批核心器件、芯片封装测试及终端设备等关键环节优质项目，达产后可实现年产值300亿元。",
+      "time": "2026-11-29 00:17:17",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202611283942410944.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 3.39,
+      "verified": true
+    },
+    {
+      "rank": 4,
+      "title": "国常会定调！新举措接续落地 资本市场持续回暖有望获支撑",
+      "summary": "【国常会定调后 资本市场持续回暖有望获支撑】11月27日召开的国务院常务会议研究持续深化资本市场投融资综合改革工作。证监会同日传达学习国常会精神，从完善稳市机制、壮大中长期投资力量、防范输入性风险、深化资本市场改革、强化全链条监管等方面部署落实。政策端与资金端同向发力，成为观察下一阶段市场运行的重要线索。",
+      "time": "2026-11-29 00:27:40",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202611283942404556.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 3.4,
+      "verified": true
+    },
+    {
+      "rank": 5,
+      "title": "万亿资金“越跌越买” 路径高度集中 流向了哪里？",
+      "summary": "【超万亿资金 流向了哪里？】11月27日举行的国务院常务会议，听取推动高质量发展综合督查情况汇报，研究持续深化资本市场投融资综合改革工作等。据新华社报道，会议释放明确“资本市场事关经济发展大局”；“谋划出台增量政策”；“国家队”要加力；中长期资金怎么稳得到明确回应；“加强输入性风险防范应对”等五大鲜明信号。相关利好消息牵动市场神经，A股迎来大幅放量反弹。今年7月以来，A股市场经历调整，审视ETF资金动向可见，7月以来各类机构及个人投资者净流入股票型ETF的金额已超过万亿元，“越跌越买”特征鲜明。",
+      "time": "2026-11-29 02:30:18",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202611283942402053.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 3.49,
+      "verified": true
+    }
+  ],
   "market_movers": {
     "us": {
       "top_gainers": [
@@ -2296,7 +2370,7 @@
     }
   },
   "signals": {
-    "generated_at": "2026-11-28 03:43:54",
+    "generated_at": "2026-11-29 02:49:42",
     "date": "2026-11-27",
     "macro_overlay": {
       "risk": 0.55,
@@ -2627,8 +2701,8 @@
   "verification_stats": {
     "quotes_total": 65,
     "quotes_verified": 64,
-    "news_total": 73,
-    "news_verified": 0
+    "news_total": 75,
+    "news_verified": 5
   },
   "watchlist_meta": {
     "title": "全球市场核心观察清单",
