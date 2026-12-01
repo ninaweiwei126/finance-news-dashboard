@@ -1,23 +1,10 @@
 {
-  "morning": {
-    "time": "14:14:44",
-    "sh_turnover_yi": 10948.2,
-    "sz_turnover_yi": 12289.24,
-    "cyb_turnover_yi": 6488.22,
-    "total_yi": 23237.44
-  },
-  "date": "2026-11-30",
   "close": {
-    "time": "20:08:52",
-    "sh_turnover_yi": 10948.2,
-    "sz_turnover_yi": 12289.24,
-    "cyb_turnover_yi": 6488.22,
-    "total_yi": 23237.44
+    "time": "21:50:20",
+    "sh_turnover_yi": 8872.96,
+    "sz_turnover_yi": 10122.68,
+    "cyb_turnover_yi": 5039.82,
+    "total_yi": 18995.65
   },
-  "afternoon": {
-    "sh_turnover_yi": 0.0,
-    "sz_turnover_yi": 0.0,
-    "cyb_turnover_yi": 0.0,
-    "total_yi": 0.0
-  }
+  "date": "2026-12-01"
 }
