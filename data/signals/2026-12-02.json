@@ -1,0 +1,297 @@
+{
+  "generated_at": "2026-12-02 17:13:10",
+  "date": "2026-12-02",
+  "macro_overlay": {
+    "risk": 0.483,
+    "risk_level": "中高",
+    "components": {
+      "treasury_10y": {
+        "value": 4.94,
+        "risk": 0.75
+      },
+      "curve_spread": {
+        "value": 0.25,
+        "risk": 0.0
+      },
+      "vix": {
+        "value": 19.26,
+        "risk": 0.2
+      }
+    },
+    "active": true
+  },
+  "holdings": [
+    {
+      "symbol": "NVDA",
+      "name_cn": "英伟达",
+      "bars": 2242,
+      "history_note": null,
+      "valid": true,
+      "date": "2026-12-02",
+      "price": 151.647,
+      "change_pct": -3.21,
+      "sub_scores": {
+        "trend_ma": {
+          "score": -1.0,
+          "d20": -6.21,
+          "d50": -23.38,
+          "d200": -24.9
+        },
+        "ma_alignment": {
+          "score": -1.0,
+          "sma50": 197.92,
+          "sma200": 201.94,
+          "cross": "death",
+          "cross_days": 2
+        },
+        "macd": {
+          "score": 0.303,
+          "macd_line": -13.798,
+          "signal": -15.39,
+          "hist": 1.591,
+          "hist_change": 0.247
+        },
+        "rsi": {
+          "score": 0.413,
+          "rsi": 39.7
+        },
+        "position": {
+          "score": -0.425,
+          "pos52": 0.23,
+          "pct_b": 0.345,
+          "high52": 239.24,
+          "low52": 125.53
+        },
+        "volume": {
+          "score": -0.5,
+          "vol_ratio": 0.64,
+          "obv_trend": -1.0
+        },
+        "relative_strength": {
+          "score": -1.0,
+          "rs20": -24.44,
+          "rs60": -29.23
+        },
+        "atr": {
+          "score": -1.0,
+          "atr_pct": 9.35
+        }
+      },
+      "composite": {
+        "raw": -0.556,
+        "adjusted": -0.422,
+        "signal": "持有偏空",
+        "confidence": 0.422,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
+      },
+      "signal": "持有偏空",
+      "score": -0.422,
+      "confidence": 0.422,
+      "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
+    },
+    {
+      "symbol": "GOOGL",
+      "name_cn": "谷歌",
+      "bars": 2242,
+      "history_note": null,
+      "valid": true,
+      "date": "2026-12-02",
+      "price": 292.545,
+      "change_pct": -2.48,
+      "sub_scores": {
+        "trend_ma": {
+          "score": -0.381,
+          "d20": 2.63,
+          "d50": -6.66,
+          "d200": -12.87
+        },
+        "ma_alignment": {
+          "score": -0.5,
+          "sma50": 313.43,
+          "sma200": 335.74,
+          "cross": null,
+          "cross_days": null
+        },
+        "macd": {
+          "score": 0.333,
+          "macd_line": -6.445,
+          "signal": -10.128,
+          "hist": 3.683,
+          "hist_change": 0.209
+        },
+        "rsi": {
+          "score": 0.023,
+          "rsi": 49.4
+        },
+        "position": {
+          "score": -0.095,
+          "pos52": 0.199,
+          "pct_b": 0.706,
+          "high52": 402.18,
+          "low52": 265.29
+        },
+        "volume": {
+          "score": 0.049,
+          "vol_ratio": 0.98,
+          "obv_trend": 0.097
+        },
+        "relative_strength": {
+          "score": 0.0,
+          "rs20": 6.65,
+          "rs60": -10.02
+        },
+        "atr": {
+          "score": -0.714,
+          "atr_pct": 4.28
+        }
+      },
+      "composite": {
+        "raw": -0.15,
+        "adjusted": -0.114,
+        "signal": "观望",
+        "confidence": 0.114,
+        "action_tip": "信号中性：多空不明显，等待方向明朗"
+      },
+      "signal": "观望",
+      "score": -0.114,
+      "confidence": 0.114,
+      "action_tip": "信号中性：多空不明显，等待方向明朗"
+    },
+    {
+      "symbol": "CRCL",
+      "name_cn": "Circle",
+      "bars": 376,
+      "history_note": "东财 K 线自 2025-06-05 起（约 14 个月），样本偏短",
+      "valid": true,
+      "date": "2026-12-02",
+      "price": 50.3,
+      "change_pct": 1.58,
+      "sub_scores": {
+        "trend_ma": {
+          "score": -1.0,
+          "d20": -12.44,
+          "d50": -30.93,
+          "d200": -41.13
+        },
+        "ma_alignment": {
+          "score": -0.5,
+          "sma50": 72.83,
+          "sma200": 85.44,
+          "cross": null,
+          "cross_days": null
+        },
+        "macd": {
+          "score": 0.222,
+          "macd_line": -7.528,
+          "signal": -7.626,
+          "hist": 0.099,
+          "hist_change": 0.348
+        },
+        "rsi": {
+          "score": 0.691,
+          "rsi": 32.7
+        },
+        "position": {
+          "score": -0.67,
+          "pos52": 0.033,
+          "pct_b": 0.297,
+          "high52": 132.84,
+          "low52": 47.51
+        },
+        "volume": {
+          "score": -0.5,
+          "vol_ratio": 0.92,
+          "obv_trend": -1.0
+        },
+        "relative_strength": {
+          "score": -1.0,
+          "rs20": -30.94,
+          "rs60": -44.18
+        },
+        "atr": {
+          "score": -1.0,
+          "atr_pct": 8.39
+        }
+      },
+      "composite": {
+        "raw": -0.515,
+        "adjusted": -0.39,
+        "signal": "持有偏空",
+        "confidence": 0.39,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
+      },
+      "signal": "持有偏空",
+      "score": -0.39,
+      "confidence": 0.39,
+      "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
+    },
+    {
+      "symbol": "SNDK",
+      "name_cn": "闪迪",
+      "bars": 447,
+      "history_note": "2025-02-24 自西部数据分拆上市，样本偏短",
+      "valid": true,
+      "date": "2026-12-02",
+      "price": 88.02,
+      "change_pct": -6.23,
+      "sub_scores": {
+        "trend_ma": {
+          "score": -1.0,
+          "d20": -10.69,
+          "d50": -41.69,
+          "d200": -45.36
+        },
+        "ma_alignment": {
+          "score": -1.0,
+          "sma50": 150.96,
+          "sma200": 161.1,
+          "cross": "death",
+          "cross_days": 2
+        },
+        "macd": {
+          "score": 0.618,
+          "macd_line": -18.2,
+          "signal": -20.459,
+          "hist": 2.259,
+          "hist_change": 0.415
+        },
+        "rsi": {
+          "score": 0.498,
+          "rsi": 37.6
+        },
+        "position": {
+          "score": -0.443,
+          "pos52": 0.238,
+          "pct_b": 0.319,
+          "high52": 291.88,
+          "low52": 24.3
+        },
+        "volume": {
+          "score": -0.27,
+          "vol_ratio": 2.08,
+          "obv_trend": -0.04
+        },
+        "relative_strength": {
+          "score": -1.0,
+          "rs20": -35.31,
+          "rs60": -55.97
+        },
+        "atr": {
+          "score": -1.0,
+          "atr_pct": 13.09
+        }
+      },
+      "composite": {
+        "raw": -0.479,
+        "adjusted": -0.363,
+        "signal": "持有偏空",
+        "confidence": 0.363,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
+      },
+      "signal": "持有偏空",
+      "score": -0.363,
+      "confidence": 0.363,
+      "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
+    }
+  ]
+}
