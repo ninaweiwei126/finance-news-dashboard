@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05 03:13:16",
-  "title": "2026-12-05 全球市场金融资讯日报",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06 02:53:15",
+  "title": "2026-12-06 全球市场金融资讯日报",
   "market_overview": [
     {
       "symbol": "000001.SS",
@@ -13,8 +13,7 @@
       "verified": true,
       "sources": [
         "tencent",
-        "sina",
-        "eastmoney"
+        "sina"
       ]
     },
     {
@@ -27,8 +26,7 @@
       "verified": true,
       "sources": [
         "tencent",
-        "sina",
-        "eastmoney"
+        "sina"
       ]
     },
     {
@@ -41,8 +39,7 @@
       "verified": true,
       "sources": [
         "tencent",
-        "sina",
-        "eastmoney"
+        "sina"
       ]
     },
     {
@@ -55,8 +52,7 @@
       "verified": true,
       "sources": [
         "tencent",
-        "sina",
-        "eastmoney"
+        "sina"
       ]
     },
     {
@@ -69,8 +65,7 @@
       "verified": true,
       "sources": [
         "tencent",
-        "sina",
-        "eastmoney"
+        "sina"
       ]
     },
     {
@@ -80,11 +75,10 @@
       "price": 26895.39,
       "change_pct": -2.59,
       "change": -715.6,
-      "verified": false,
+      "verified": true,
       "sources": [
         "tencent",
-        "sina",
-        "eastmoney"
+        "sina"
       ]
     },
     {
@@ -146,32 +140,67 @@
   "top5": [
     {
       "rank": 1,
-      "title": "特斯拉中国辅助驾驶套件开放：售价6.4万元 Model 3、Model Y等10个车型版本可开通",
-      "summary": "12月4日，《每日经济新闻》记者在特斯拉中国官网查阅发现，特斯拉中国更新了“特斯拉辅助驾驶”（即特斯拉FSD中国版本）功能适用车型名单。根据特斯拉方面披露的信息，即日起，符合开通条件且已完成车辆交付及套件购买的车辆，预计2至6周完成开通准备，实际时长可能因情况变化而延长。后续，该功能将逐步覆盖更多车型。",
-      "time": "2026-12-05 00:37:58",
+      "title": "非农爆冷美股意外暴跌 年末行情还有戏吗？",
+      "summary": "【非农爆冷美股意外暴跌 年末行情还有戏吗？】美国关键非农数据意外爆冷。12月4日，美国劳工统计局公布的数据显示，11月季调后非农就业人数减少6000人，市场预期为增加9万人。9月和10月数据合计下修7.8万人，9月新增就业修正后仅剩3000人。分行业看，休闲和酒店业、运输仓储业以及政府部门是主要拖累，零售业和金融业也在减少岗位。医疗保健和制造业则分别新增1.7万和1.3万个岗位，后者持续受益于AI投资热潮和国防开支增加。",
+      "time": "2026-12-06 00:01:00",
       "source": "eastmoney",
       "sub_source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612053948138744.html",
-      "related_symbols": [
-        "TSLA"
-      ],
-      "related_names": [
-        "特斯拉"
-      ],
-      "score": 5.39,
+      "url": "https://finance.eastmoney.com/a/202612053948445867.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 4.38,
       "verified": true
     },
     {
       "rank": 2,
-      "title": "证监会拟立处罚新规 严打内幕交易“老鼠仓”",
-      "summary": "12月4日，中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》（以下简称《内幕交易处罚规则》）和《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》（以下简称《利用未公开信息交易处罚规则》）两项规范性文件公开征求意见。从内容来看，上述两项规则分别聚焦内幕交易、利用未公开信息交易（俗称“老鼠仓”）两类违法行为，进一步细化相关行为认定标准，明确裁量处罚尺度。",
-      "time": "2026-12-05 00:41:00",
+      "title": "加密货币全线跳水！资金大出逃！一则消息突袭比特币",
+      "summary": "周末，加密市场的大规模抛售仍在持续。12月5日晚间，加密货币市场继续大幅下挫，比特币盘中一度跌破4.2万美元。截至发稿，比特币24小时内跌幅超过19%，报4.22万美元。以太坊、BNB跌超18%，Solana跌超17%，ZEC跌超13%，XRP跌超12%，HYPE跌超11%。目前，比特币总市值已跌破1万亿美元，为2024年以来最低水平。",
+      "time": "2026-12-06 00:34:39",
       "source": "eastmoney",
       "sub_source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612053948143456.html",
+      "url": "https://finance.eastmoney.com/a/202612053948459478.html",
       "related_symbols": [],
       "related_names": [],
-      "score": 3.39,
+      "score": 4.4,
+      "verified": true
+    },
+    {
+      "rank": 3,
+      "title": "环球下周看点：美联储年内最后一次决议来袭 AI交易能否迎来转机？",
+      "summary": "展望下周，全球金融市场将迎来年内最后一轮重要政策与经济数据考验。美联储将公布2026年最后一次利率决议，美国11月CPI数据也将紧随其后。在美股近期经历剧烈震荡、人工智能(AI)概念股反弹乏力的背景下，投资者正试图从这两项关键事件中寻找2027年市场走势的线索。与此同时，澳大利亚、加拿大、新西兰等多国央行也将公布利率决定。",
+      "time": "2026-12-06 01:58:00",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612063948470988.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 7.46,
+      "verified": true
+    },
+    {
+      "rank": 4,
+      "title": "AI模型加速破解加密技术！Anthropic与OpenAI将后量子密码迁移提前至2027年上半年",
+      "summary": "【Anthropic、OpenAI：一些加密技术存在弱点 将把后量子密码技术迁移提前至2027年上半年】Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。Anthropic和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。",
+      "time": "2026-12-06 02:52:36",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612063948470396.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 3.5,
+      "verified": true
+    },
+    {
+      "rank": 5,
+      "title": "俄国家原子能公司：扎波罗热核电站恢复外部供电",
+      "summary": "【俄国家原子能公司：扎波罗热核电站恢复外部供电】当地时间12月5日，俄罗斯国家原子能公司首席执行官利哈乔夫表示，扎波罗热核电站外部供电已恢复，但目前仍面临柴油储备不足的难题。他指出，俄方正全力以最安全的方式组织燃料运送。",
+      "time": "2026-12-06 03:52:23",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612063948470590.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 3.5,
       "verified": true
     }
   ],
@@ -369,7 +398,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -399,7 +428,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -429,7 +458,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -459,7 +488,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -489,7 +518,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -519,7 +548,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -549,7 +578,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -579,7 +608,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -608,12 +637,13 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina"
+          "sina",
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(2个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -638,7 +668,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -667,13 +697,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -697,12 +726,13 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina"
+          "sina",
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(2个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -726,12 +756,13 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina"
+          "sina",
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(2个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -755,12 +786,13 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina"
+          "sina",
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(2个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -784,13 +816,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -814,12 +845,13 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina"
+          "sina",
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(2个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -843,12 +875,13 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina"
+          "sina",
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(2个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -872,12 +905,13 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina"
+          "sina",
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(2个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -901,12 +935,13 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina"
+          "sina",
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(2个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -930,12 +965,13 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina"
+          "sina",
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(2个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -960,7 +996,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -989,13 +1025,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1019,13 +1054,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1050,7 +1084,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1079,13 +1113,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1109,13 +1142,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
-        "verified": false,
+        "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源价格偏差11.20%超过容忍"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1199,13 +1231,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1229,13 +1260,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1259,13 +1289,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1289,8 +1318,7 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": false,
         "cross_checked": true,
@@ -1320,13 +1348,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1350,13 +1377,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1380,13 +1406,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1410,13 +1435,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1440,13 +1464,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1470,13 +1493,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1500,13 +1522,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1530,13 +1551,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1560,13 +1580,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1590,13 +1609,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       }
     ],
@@ -1623,7 +1641,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1653,7 +1671,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1683,7 +1701,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1713,7 +1731,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1743,7 +1761,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1773,7 +1791,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1803,7 +1821,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1833,7 +1851,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1863,7 +1881,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1893,7 +1911,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1923,7 +1941,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1953,7 +1971,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -1983,7 +2001,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -2013,7 +2031,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -2043,7 +2061,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -2073,7 +2091,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -2103,7 +2121,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -2133,7 +2151,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -2163,7 +2181,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -2193,7 +2211,7 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney"
+          "tradingview"
         ],
         "verified": true,
         "cross_checked": true,
@@ -2222,13 +2240,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -2252,13 +2269,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -2282,13 +2298,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       }
     ]
@@ -2311,7 +2326,7 @@
       "error": null
     },
     "tradingview": {
-      "ok": false,
+      "ok": true,
       "error": null
     },
     "investing": {
@@ -2328,7 +2343,7 @@
     }
   },
   "signals": {
-    "generated_at": "2026-12-05 03:18:58",
+    "generated_at": "2026-12-06 02:53:59",
     "date": "2026-12-04",
     "macro_overlay": {
       "risk": 0.689,
@@ -2626,41 +2641,41 @@
   },
   "history_status": {
     "NVDA": {
-      "ok": true,
-      "bars": 2244,
-      "latest": "2026-12-04"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     },
     "GOOGL": {
-      "ok": true,
-      "bars": 2244,
-      "latest": "2026-12-04"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     },
     "CRCL": {
-      "ok": true,
-      "bars": 378,
-      "latest": "2026-12-04"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     },
     "SNDK": {
-      "ok": true,
-      "bars": 449,
-      "latest": "2026-12-04"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     },
     "SPX": {
-      "ok": true,
-      "bars": 2244,
-      "latest": "2026-12-04"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     },
     "NDX": {
-      "ok": true,
-      "bars": 2244,
-      "latest": "2026-12-04"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     }
   },
   "verification_stats": {
     "quotes_total": 65,
-    "quotes_verified": 63,
-    "news_total": 72,
-    "news_verified": 2
+    "quotes_verified": 64,
+    "news_total": 74,
+    "news_verified": 13
   },
   "watchlist_meta": {
     "title": "全球市场核心观察清单",
