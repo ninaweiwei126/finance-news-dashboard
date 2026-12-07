@@ -1,10 +1,10 @@
 {
-  "close": {
-    "time": "15:50:12",
-    "sh_turnover_yi": 9341.6,
-    "sz_turnover_yi": 10891.0,
-    "cyb_turnover_yi": 5180.67,
-    "total_yi": 20232.61
+  "morning": {
+    "time": "14:01:10",
+    "sh_turnover_yi": 7332.21,
+    "sz_turnover_yi": 8410.99,
+    "cyb_turnover_yi": 3820.0,
+    "total_yi": 15743.19
   },
-  "date": "2026-12-04"
+  "date": "2026-12-07"
 }
