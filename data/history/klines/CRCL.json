@@ -1,7 +1,7 @@
 {
  "symbol": "CRCL",
  "name": "Circle Internet Group Inc-A",
- "updated": "2026-12-11 11:21:38",
+ "updated": "2026-12-13 09:27:56",
  "bars": [
   {
    "date": "2025-06-05",
@@ -3822,6 +3822,16 @@
    "volume": 8205100.0,
    "amount": 383761376.0,
    "change_pct": -5.95
+  },
+  {
+   "date": "2026-12-11",
+   "open": 45.725,
+   "close": 44.08,
+   "high": 45.84,
+   "low": 44.05,
+   "volume": 7113364.0,
+   "amount": 317764528.0,
+   "change_pct": -3.92
   }
  ]
 }
