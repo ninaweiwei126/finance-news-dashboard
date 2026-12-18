@@ -1,0 +1,2593 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18 01:05:22",
+  "title": "2026-12-18 全球市场金融资讯日报",
+  "market_overview": [
+    {
+      "symbol": "000001.SS",
+      "name_cn": "上证指数",
+      "name_en": "SSE Composite",
+      "price": 3616.04,
+      "change_pct": -0.17,
+      "change": -6.1,
+      "verified": true,
+      "sources": [
+        "tencent",
+        "sina"
+      ]
+    },
+    {
+      "symbol": "399001.SZ",
+      "name_cn": "深证成指",
+      "name_en": "SZSE Component",
+      "price": 10813.23,
+      "change_pct": 0.07,
+      "change": 7.04,
+      "verified": false,
+      "sources": [
+        "tencent"
+      ]
+    },
+    {
+      "symbol": "399006.SZ",
+      "name_cn": "创业板指",
+      "name_en": "ChiNext",
+      "price": 2366.47,
+      "change_pct": 0.31,
+      "change": 7.26,
+      "verified": false,
+      "sources": [
+        "tencent"
+      ]
+    },
+    {
+      "symbol": "^HSI",
+      "name_cn": "恒生指数",
+      "name_en": "Hang Seng",
+      "price": 21872.67,
+      "change_pct": -0.38,
+      "change": -84.14,
+      "verified": true,
+      "sources": [
+        "tencent",
+        "sina"
+      ]
+    },
+    {
+      "symbol": "^HSCE",
+      "name_cn": "国企指数",
+      "name_en": "HSCEI",
+      "price": 7472.74,
+      "change_pct": -0.2,
+      "change": -15.18,
+      "verified": true,
+      "sources": [
+        "tencent",
+        "sina"
+      ]
+    },
+    {
+      "symbol": "^NDX",
+      "name_cn": "纳斯达克100",
+      "name_en": "Nasdaq 100",
+      "price": 27406.29,
+      "change_pct": 4.39,
+      "change": 1153.61,
+      "verified": true,
+      "sources": [
+        "tencent",
+        "sina"
+      ]
+    },
+    {
+      "symbol": "^GSPC",
+      "name_cn": "标普500",
+      "name_en": "S&P 500",
+      "price": 7196.6,
+      "change_pct": 3.19,
+      "change": 222.52,
+      "verified": true,
+      "sources": [
+        "tencent",
+        "sina"
+      ]
+    },
+    {
+      "symbol": "^DJI",
+      "name_cn": "道琼斯",
+      "name_en": "Dow Jones",
+      "price": 48973.79,
+      "change_pct": 2.21,
+      "change": 1057.37,
+      "verified": true,
+      "sources": [
+        "tencent",
+        "sina"
+      ]
+    }
+  ],
+  "macro": {
+    "treasury": {
+      "date": "2026-12-17",
+      "yields": {
+        "2Y": 4.81,
+        "5Y": 4.82,
+        "10Y": 4.99,
+        "30Y": 5.38
+      },
+      "change_1d_bp": {
+        "2Y": 10.0,
+        "5Y": 9.0,
+        "10Y": 9.0,
+        "30Y": 8.0
+      },
+      "change_5d_bp": {
+        "2Y": 10.0,
+        "5Y": 9.0,
+        "10Y": 9.0,
+        "30Y": 8.0
+      },
+      "spread_10y_2y": 0.18
+    },
+    "vix": {
+      "date": "2026-12-16",
+      "close": 23.77,
+      "change_1d": -1.63
+    }
+  },
+  "top5": [],
+  "market_movers": {
+    "us": {
+      "top_gainers": [
+        {
+          "symbol": "NVDA",
+          "name_cn": "英伟达",
+          "change_pct": 11.75
+        },
+        {
+          "symbol": "AMD",
+          "name_cn": "超威半导体",
+          "change_pct": 11.6
+        },
+        {
+          "symbol": "CRCL",
+          "name_cn": "Circle",
+          "change_pct": 10.19
+        },
+        {
+          "symbol": "INTC",
+          "name_cn": "英特尔",
+          "change_pct": 9.21
+        },
+        {
+          "symbol": "AVGO",
+          "name_cn": "博通",
+          "change_pct": 7.87
+        }
+      ],
+      "top_losers": [
+        {
+          "symbol": "PG",
+          "name_cn": "宝洁",
+          "change_pct": -0.51
+        },
+        {
+          "symbol": "KO",
+          "name_cn": "可口可乐",
+          "change_pct": -0.38
+        },
+        {
+          "symbol": "JNJ",
+          "name_cn": "强生",
+          "change_pct": -0.23
+        },
+        {
+          "symbol": "DIS",
+          "name_cn": "迪士尼",
+          "change_pct": 0.1
+        },
+        {
+          "symbol": "WMT",
+          "name_cn": "沃尔玛",
+          "change_pct": 0.58
+        }
+      ]
+    },
+    "hk": {
+      "top_gainers": [
+        {
+          "symbol": "1299.HK",
+          "name_cn": "友邦保险",
+          "change_pct": 0.8
+        },
+        {
+          "symbol": "1024.HK",
+          "name_cn": "快手-W",
+          "change_pct": -0.09
+        },
+        {
+          "symbol": "0700.HK",
+          "name_cn": "腾讯控股",
+          "change_pct": -0.12
+        },
+        {
+          "symbol": "9988.HK",
+          "name_cn": "阿里巴巴-W",
+          "change_pct": -0.12
+        },
+        {
+          "symbol": "2318.HK",
+          "name_cn": "中国平安",
+          "change_pct": -0.2
+        }
+      ],
+      "top_losers": [
+        {
+          "symbol": "2020.HK",
+          "name_cn": "安踏体育",
+          "change_pct": -2.73
+        },
+        {
+          "symbol": "9999.HK",
+          "name_cn": "网易-S",
+          "change_pct": -2.4
+        },
+        {
+          "symbol": "1810.HK",
+          "name_cn": "小米集团-W",
+          "change_pct": -1.95
+        },
+        {
+          "symbol": "3690.HK",
+          "name_cn": "美团-W",
+          "change_pct": -1.31
+        },
+        {
+          "symbol": "9618.HK",
+          "name_cn": "京东集团-SW",
+          "change_pct": -1.05
+        }
+      ]
+    },
+    "cn": {
+      "top_gainers": [
+        {
+          "symbol": "002475.SZ",
+          "name_cn": "立讯精密",
+          "change_pct": 3.1
+        },
+        {
+          "symbol": "601899.SS",
+          "name_cn": "紫金矿业",
+          "change_pct": 2.43
+        },
+        {
+          "symbol": "601138.SS",
+          "name_cn": "工业富联",
+          "change_pct": 2.41
+        },
+        {
+          "symbol": "600036.SS",
+          "name_cn": "招商银行",
+          "change_pct": 0.31
+        },
+        {
+          "symbol": "300750.SZ",
+          "name_cn": "宁德时代",
+          "change_pct": 0.28
+        }
+      ],
+      "top_losers": [
+        {
+          "symbol": "600276.SS",
+          "name_cn": "恒瑞医药",
+          "change_pct": -5.3
+        },
+        {
+          "symbol": "601012.SS",
+          "name_cn": "隆基绿能",
+          "change_pct": -1.85
+        },
+        {
+          "symbol": "002415.SZ",
+          "name_cn": "海康威视",
+          "change_pct": -1.42
+        },
+        {
+          "symbol": "300059.SZ",
+          "name_cn": "东方财富",
+          "change_pct": -1.0
+        },
+        {
+          "symbol": "000651.SZ",
+          "name_cn": "格力电器",
+          "change_pct": -0.98
+        }
+      ]
+    }
+  },
+  "quotes": {
+    "us": [
+      {
+        "symbol": "AAPL",
+        "secid": "105.AAPL",
+        "name_cn": "苹果",
+        "name_en": "Apple",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 328.73,
+        "change": 2.16,
+        "change_pct": 0.66,
+        "high": 329.9,
+        "low": 324.96,
+        "open": 326.05,
+        "prev_close": 326.57,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "secid": "105.MSFT",
+        "name_cn": "微软",
+        "name_en": "Microsoft",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 439.2,
+        "change": 16.91,
+        "change_pct": 4.0,
+        "high": 441.96,
+        "low": 430.91,
+        "open": 431.29,
+        "prev_close": 422.29,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "secid": "105.NVDA",
+        "name_cn": "英伟达",
+        "name_en": "NVIDIA",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 137.77,
+        "change": 14.49,
+        "change_pct": 11.75,
+        "high": 138.46,
+        "low": 130.35,
+        "open": 130.41,
+        "prev_close": 123.28,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "secid": "105.GOOGL",
+        "name_cn": "谷歌",
+        "name_en": "Alphabet",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 279.92,
+        "change": 13.92,
+        "change_pct": 5.23,
+        "high": 280.85,
+        "low": 270.91,
+        "open": 271.09,
+        "prev_close": 266.0,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "secid": "105.AMZN",
+        "name_cn": "亚马逊",
+        "name_en": "Amazon",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 259.43,
+        "change": 9.14,
+        "change_pct": 3.65,
+        "high": 260.3,
+        "low": 253.87,
+        "open": 254.8,
+        "prev_close": 250.29,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "META",
+        "secid": "105.META",
+        "name_cn": "Meta",
+        "name_en": "Meta Platforms",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 703.8,
+        "change": 25.89,
+        "change_pct": 3.82,
+        "high": 712.45,
+        "low": 687.5,
+        "open": 692.03,
+        "prev_close": 677.91,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "secid": "105.TSLA",
+        "name_cn": "特斯拉",
+        "name_en": "Tesla",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 376.03,
+        "change": 12.47,
+        "change_pct": 3.43,
+        "high": 381.13,
+        "low": 371.08,
+        "open": 373.05,
+        "prev_close": 363.56,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "AVGO",
+        "secid": "105.AVGO",
+        "name_cn": "博通",
+        "name_en": "Broadcom",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 389.05,
+        "change": 28.37,
+        "change_pct": 7.87,
+        "high": 389.64,
+        "low": 368.0,
+        "open": 369.91,
+        "prev_close": 360.68,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "ORCL",
+        "secid": "105.ORCL",
+        "name_cn": "甲骨文",
+        "name_en": "Oracle",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 120.01,
+        "change": 7.59,
+        "change_pct": 6.75,
+        "high": 121.06,
+        "low": 116.49,
+        "open": 116.85,
+        "prev_close": 112.42,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "NFLX",
+        "secid": "105.NFLX",
+        "name_cn": "奈飞",
+        "name_en": "Netflix",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 60.48,
+        "change": 0.88,
+        "change_pct": 1.48,
+        "high": 60.69,
+        "low": 59.23,
+        "open": 59.95,
+        "prev_close": 59.6,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "secid": "105.AMD",
+        "name_cn": "超威半导体",
+        "name_en": "AMD",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 507.18,
+        "change": 52.73,
+        "change_pct": 11.6,
+        "high": 509.38,
+        "low": 471.92,
+        "open": 473.09,
+        "prev_close": 454.45,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "TSM",
+        "secid": "105.TSM",
+        "name_cn": "台积电(ADR)",
+        "name_en": "TSMC ADR",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 357.07,
+        "change": 23.67,
+        "change_pct": 7.1,
+        "high": 357.82,
+        "low": 343.6,
+        "open": 344.81,
+        "prev_close": 333.4,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "V",
+        "secid": "105.V",
+        "name_cn": "维萨",
+        "name_en": "Visa",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "金融"
+        ],
+        "price": 423.64,
+        "change": 4.68,
+        "change_pct": 1.12,
+        "high": 424.27,
+        "low": 416.39,
+        "open": 417.68,
+        "prev_close": 418.96,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "JPM",
+        "secid": "105.JPM",
+        "name_cn": "摩根大通",
+        "name_en": "JPMorgan",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "金融"
+        ],
+        "price": 300.9,
+        "change": 8.89,
+        "change_pct": 3.04,
+        "high": 301.56,
+        "low": 293.83,
+        "open": 295.06,
+        "prev_close": 292.01,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "WMT",
+        "secid": "105.WMT",
+        "name_cn": "沃尔玛",
+        "name_en": "Walmart",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "消费"
+        ],
+        "price": 120.12,
+        "change": 0.69,
+        "change_pct": 0.58,
+        "high": 120.34,
+        "low": 118.28,
+        "open": 118.29,
+        "prev_close": 119.43,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "XOM",
+        "secid": "105.XOM",
+        "name_cn": "埃克森美孚",
+        "name_en": "Exxon Mobil",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "能源"
+        ],
+        "price": 150.13,
+        "change": 3.23,
+        "change_pct": 2.2,
+        "high": 150.39,
+        "low": 148.03,
+        "open": 148.66,
+        "prev_close": 146.9,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "JNJ",
+        "secid": "105.JNJ",
+        "name_cn": "强生",
+        "name_en": "Johnson & Johnson",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "医疗"
+        ],
+        "price": 252.92,
+        "change": -0.58,
+        "change_pct": -0.23,
+        "high": 253.29,
+        "low": 249.91,
+        "open": 252.52,
+        "prev_close": 253.5,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "PG",
+        "secid": "105.PG",
+        "name_cn": "宝洁",
+        "name_en": "Procter & Gamble",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "消费"
+        ],
+        "price": 171.9,
+        "change": -0.88,
+        "change_pct": -0.51,
+        "high": 172.21,
+        "low": 170.45,
+        "open": 170.56,
+        "prev_close": 172.78,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "KO",
+        "secid": "105.KO",
+        "name_cn": "可口可乐",
+        "name_en": "Coca-Cola",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "消费"
+        ],
+        "price": 92.79,
+        "change": -0.35,
+        "change_pct": -0.38,
+        "high": 93.11,
+        "low": 91.8,
+        "open": 91.96,
+        "prev_close": 93.14,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "DIS",
+        "secid": "105.DIS",
+        "name_cn": "迪士尼",
+        "name_en": "Disney",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "传媒"
+        ],
+        "price": 126.37,
+        "change": 0.13,
+        "change_pct": 0.1,
+        "high": 126.83,
+        "low": 124.96,
+        "open": 125.75,
+        "prev_close": 126.24,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "INTC",
+        "secid": "105.INTC",
+        "name_cn": "英特尔",
+        "name_en": "Intel",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 58.59,
+        "change": 4.94,
+        "change_pct": 9.21,
+        "high": 58.83,
+        "low": 54.87,
+        "open": 54.93,
+        "prev_close": 53.65,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "QCOM",
+        "secid": "105.QCOM",
+        "name_cn": "高通",
+        "name_en": "Qualcomm",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 168.01,
+        "change": 10.8,
+        "change_pct": 6.87,
+        "high": 168.48,
+        "low": 161.25,
+        "open": 161.97,
+        "prev_close": 157.21,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "MU",
+        "secid": "105.MU",
+        "name_cn": "美光",
+        "name_en": "Micron",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 859.81,
+        "change": 58.02,
+        "change_pct": 7.24,
+        "high": 863.78,
+        "low": 811.67,
+        "open": 816.65,
+        "prev_close": 801.79,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "CRCL",
+        "secid": "106.CRCL",
+        "name_cn": "Circle",
+        "name_en": "Circle Internet Group (CRCL)",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "金融科技"
+        ],
+        "price": 44.86,
+        "change": 4.15,
+        "change_pct": 10.19,
+        "high": 44.99,
+        "low": 42.15,
+        "open": 42.38,
+        "prev_close": 40.71,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(3个源)"
+        ]
+      },
+      {
+        "symbol": "SNDK",
+        "secid": "105.SNDK",
+        "name_cn": "闪迪",
+        "name_en": "SanDisk",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "科技"
+        ],
+        "price": 96.55,
+        "change": 4.54,
+        "change_pct": 4.93,
+        "high": 98.44,
+        "low": 93.1,
+        "open": 96.08,
+        "prev_close": 92.01,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "^NDX",
+        "secid": "100.NDX",
+        "name_cn": "纳斯达克100",
+        "name_en": "Nasdaq 100",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "指数"
+        ],
+        "price": 27406.29,
+        "change": 1153.61,
+        "change_pct": 4.39,
+        "high": 27411.28,
+        "low": 26715.66,
+        "open": 26744.61,
+        "prev_close": 26252.68,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "^GSPC",
+        "secid": "100.SPX",
+        "name_cn": "标普500",
+        "name_en": "S&P 500",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "指数"
+        ],
+        "price": 7196.6,
+        "change": 222.52,
+        "change_pct": 3.19,
+        "high": 7198.5,
+        "low": 7055.47,
+        "open": 7055.47,
+        "prev_close": 6974.08,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "^DJI",
+        "secid": "100.DJI",
+        "name_cn": "道琼斯",
+        "name_en": "Dow Jones",
+        "market": "us",
+        "currency": "USD",
+        "tags": [
+          "指数"
+        ],
+        "price": 48973.79,
+        "change": 1057.37,
+        "change_pct": 2.21,
+        "high": 48985.3,
+        "low": 48154.67,
+        "open": 48230.27,
+        "prev_close": 47916.42,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      }
+    ],
+    "hk": [
+      {
+        "symbol": "0700.HK",
+        "secid": "116.00700",
+        "name_cn": "腾讯控股",
+        "name_en": "Tencent",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "科技"
+        ],
+        "price": 342.0,
+        "change": -0.4,
+        "change_pct": -0.12,
+        "high": 343.4,
+        "low": 337.6,
+        "open": 340.0,
+        "prev_close": 342.4,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "9988.HK",
+        "secid": "116.09988",
+        "name_cn": "阿里巴巴-W",
+        "name_en": "Alibaba",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "科技"
+        ],
+        "price": 82.0,
+        "change": -0.1,
+        "change_pct": -0.12,
+        "high": 82.3,
+        "low": 81.2,
+        "open": 81.35,
+        "prev_close": 82.1,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "3690.HK",
+        "secid": "116.03690",
+        "name_cn": "美团-W",
+        "name_en": "Meituan",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "科技"
+        ],
+        "price": 68.05,
+        "change": -0.9,
+        "change_pct": -1.31,
+        "high": 69.2,
+        "low": 67.7,
+        "open": 68.3,
+        "prev_close": 68.95,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "1810.HK",
+        "secid": "116.01810",
+        "name_cn": "小米集团-W",
+        "name_en": "Xiaomi",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "科技"
+        ],
+        "price": 24.16,
+        "change": -0.48,
+        "change_pct": -1.95,
+        "high": 24.62,
+        "low": 24.14,
+        "open": 24.4,
+        "prev_close": 24.64,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "0941.HK",
+        "secid": "116.00941",
+        "name_cn": "中国移动",
+        "name_en": "China Mobile",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "通信"
+        ],
+        "price": 77.35,
+        "change": -0.35,
+        "change_pct": -0.45,
+        "high": 77.7,
+        "low": 77.2,
+        "open": 77.55,
+        "prev_close": 77.7,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "1299.HK",
+        "secid": "116.01299",
+        "name_cn": "友邦保险",
+        "name_en": "AIA",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "金融"
+        ],
+        "price": 69.3,
+        "change": 0.55,
+        "change_pct": 0.8,
+        "high": 69.7,
+        "low": 68.0,
+        "open": 69.35,
+        "prev_close": 68.75,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "2318.HK",
+        "secid": "116.02318",
+        "name_cn": "中国平安",
+        "name_en": "Ping An",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "金融"
+        ],
+        "price": 49.52,
+        "change": -0.1,
+        "change_pct": -0.2,
+        "high": 49.8,
+        "low": 49.26,
+        "open": 49.52,
+        "prev_close": 49.62,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "9999.HK",
+        "secid": "116.09999",
+        "name_cn": "网易-S",
+        "name_en": "NetEase",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "科技"
+        ],
+        "price": 166.6,
+        "change": -4.1,
+        "change_pct": -2.4,
+        "high": 168.7,
+        "low": 166.1,
+        "open": 168.6,
+        "prev_close": 170.7,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "9618.HK",
+        "secid": "116.09618",
+        "name_cn": "京东集团-SW",
+        "name_en": "JD.com",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "科技"
+        ],
+        "price": 103.4,
+        "change": -1.1,
+        "change_pct": -1.05,
+        "high": 103.8,
+        "low": 102.7,
+        "open": 103.7,
+        "prev_close": 104.5,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "1024.HK",
+        "secid": "116.01024",
+        "name_cn": "快手-W",
+        "name_en": "Kuaishou",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "科技"
+        ],
+        "price": 21.18,
+        "change": -0.02,
+        "change_pct": -0.09,
+        "high": 21.32,
+        "low": 20.8,
+        "open": 21.2,
+        "prev_close": 21.2,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "0388.HK",
+        "secid": "116.00388",
+        "name_cn": "香港交易所",
+        "name_en": "HKEX",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "金融"
+        ],
+        "price": 349.6,
+        "change": -2.0,
+        "change_pct": -0.57,
+        "high": 351.4,
+        "low": 346.8,
+        "open": 346.8,
+        "prev_close": 351.6,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "2020.HK",
+        "secid": "116.02020",
+        "name_cn": "安踏体育",
+        "name_en": "ANTA Sports",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "消费"
+        ],
+        "price": 78.45,
+        "change": -2.2,
+        "change_pct": -2.73,
+        "high": 80.25,
+        "low": 78.15,
+        "open": 80.15,
+        "prev_close": 80.65,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "^HSI",
+        "secid": "100.HSI",
+        "name_cn": "恒生指数",
+        "name_en": "Hang Seng",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "指数"
+        ],
+        "price": 21872.67,
+        "change": -84.14,
+        "change_pct": -0.38,
+        "high": 21928.18,
+        "low": 21757.25,
+        "open": 21842.3,
+        "prev_close": 21956.81,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "^HSCE",
+        "secid": "100.HSCEI",
+        "name_cn": "国企指数",
+        "name_en": "HSCEI",
+        "market": "hk",
+        "currency": "HKD",
+        "tags": [
+          "指数"
+        ],
+        "price": 7472.74,
+        "change": -15.18,
+        "change_pct": -0.2,
+        "high": 7494.54,
+        "low": 7428.9,
+        "open": 7457.92,
+        "prev_close": 7487.92,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      }
+    ],
+    "cn": [
+      {
+        "symbol": "600519.SS",
+        "secid": "1.600519",
+        "name_cn": "贵州茅台",
+        "name_en": "Kweichow Moutai",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "消费"
+        ],
+        "price": 1512.0,
+        "change": -2.02,
+        "change_pct": -0.13,
+        "high": 1524.1,
+        "low": 1506.06,
+        "open": 1508.0,
+        "prev_close": 1514.02,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "601318.SS",
+        "secid": "1.601318",
+        "name_cn": "中国平安",
+        "name_en": "Ping An",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "金融"
+        ],
+        "price": 53.46,
+        "change": 0.04,
+        "change_pct": 0.07,
+        "high": 53.62,
+        "low": 53.11,
+        "open": 53.29,
+        "prev_close": 53.42,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "600036.SS",
+        "secid": "1.600036",
+        "name_cn": "招商银行",
+        "name_en": "China Merchants Bank",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "金融"
+        ],
+        "price": 42.24,
+        "change": 0.13,
+        "change_pct": 0.31,
+        "high": 42.25,
+        "low": 41.8,
+        "open": 42.1,
+        "prev_close": 42.11,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "300750.SZ",
+        "secid": "0.300750",
+        "name_cn": "宁德时代",
+        "name_en": "CATL",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "新能源"
+        ],
+        "price": 206.73,
+        "change": 0.57,
+        "change_pct": 0.28,
+        "high": 209.66,
+        "low": 205.48,
+        "open": 207.0,
+        "prev_close": 206.16,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "002594.SZ",
+        "secid": "0.002594",
+        "name_cn": "比亚迪",
+        "name_en": "BYD",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "新能源"
+        ],
+        "price": 74.59,
+        "change": -0.32,
+        "change_pct": -0.43,
+        "high": 75.88,
+        "low": 74.52,
+        "open": 74.91,
+        "prev_close": 74.91,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "000858.SZ",
+        "secid": "0.000858",
+        "name_cn": "五粮液",
+        "name_en": "Wuliangye",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "消费"
+        ],
+        "price": 75.98,
+        "change": -0.62,
+        "change_pct": -0.81,
+        "high": 76.96,
+        "low": 75.88,
+        "open": 76.35,
+        "prev_close": 76.6,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "601899.SS",
+        "secid": "1.601899",
+        "name_cn": "紫金矿业",
+        "name_en": "Zijin Mining",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "资源"
+        ],
+        "price": 25.25,
+        "change": 0.6,
+        "change_pct": 2.43,
+        "high": 25.25,
+        "low": 24.55,
+        "open": 24.58,
+        "prev_close": 24.65,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "601012.SS",
+        "secid": "1.601012",
+        "name_cn": "隆基绿能",
+        "name_en": "LONGi",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "新能源"
+        ],
+        "price": 10.6,
+        "change": -0.2,
+        "change_pct": -1.85,
+        "high": 10.82,
+        "low": 10.59,
+        "open": 10.75,
+        "prev_close": 10.8,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "600030.SS",
+        "secid": "1.600030",
+        "name_cn": "中信证券",
+        "name_en": "CITIC Securities",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "金融"
+        ],
+        "price": 25.19,
+        "change": -0.01,
+        "change_pct": -0.04,
+        "high": 25.4,
+        "low": 25.15,
+        "open": 25.22,
+        "prev_close": 25.2,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "000333.SZ",
+        "secid": "0.000333",
+        "name_cn": "美的集团",
+        "name_en": "Midea",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "消费"
+        ],
+        "price": 92.53,
+        "change": -0.09,
+        "change_pct": -0.1,
+        "high": 93.08,
+        "low": 91.71,
+        "open": 92.5,
+        "prev_close": 92.62,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "002415.SZ",
+        "secid": "0.002415",
+        "name_cn": "海康威视",
+        "name_en": "Hikvision",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "科技"
+        ],
+        "price": 35.52,
+        "change": -0.51,
+        "change_pct": -1.42,
+        "high": 36.01,
+        "low": 35.42,
+        "open": 35.99,
+        "prev_close": 36.03,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "688981.SS",
+        "secid": "1.688981",
+        "name_cn": "中芯国际",
+        "name_en": "SMIC",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "科技"
+        ],
+        "price": 119.25,
+        "change": -0.47,
+        "change_pct": -0.39,
+        "high": 120.5,
+        "low": 117.15,
+        "open": 120.0,
+        "prev_close": 119.72,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "601138.SS",
+        "secid": "1.601138",
+        "name_cn": "工业富联",
+        "name_en": "Foxconn Industrial",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "科技"
+        ],
+        "price": 38.68,
+        "change": 0.91,
+        "change_pct": 2.41,
+        "high": 39.5,
+        "low": 38.14,
+        "open": 38.14,
+        "prev_close": 37.77,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "300059.SZ",
+        "secid": "0.300059",
+        "name_cn": "东方财富",
+        "name_en": "East Money",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "金融"
+        ],
+        "price": 17.88,
+        "change": -0.18,
+        "change_pct": -1.0,
+        "high": 18.11,
+        "low": 17.85,
+        "open": 18.09,
+        "prev_close": 18.06,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "600900.SS",
+        "secid": "1.600900",
+        "name_cn": "长江电力",
+        "name_en": "Yangtze Power",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "公用"
+        ],
+        "price": 30.37,
+        "change": -0.3,
+        "change_pct": -0.98,
+        "high": 30.66,
+        "low": 30.15,
+        "open": 30.66,
+        "prev_close": 30.67,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "601088.SS",
+        "secid": "1.601088",
+        "name_cn": "中国神华",
+        "name_en": "China Shenhua",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "能源"
+        ],
+        "price": 50.2,
+        "change": -0.16,
+        "change_pct": -0.32,
+        "high": 50.3,
+        "low": 49.74,
+        "open": 50.3,
+        "prev_close": 50.36,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "601857.SS",
+        "secid": "1.601857",
+        "name_cn": "中国石油",
+        "name_en": "PetroChina",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "能源"
+        ],
+        "price": 12.1,
+        "change": -0.01,
+        "change_pct": -0.08,
+        "high": 12.26,
+        "low": 12.02,
+        "open": 12.17,
+        "prev_close": 12.11,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "600276.SS",
+        "secid": "1.600276",
+        "name_cn": "恒瑞医药",
+        "name_en": "Hengrui Pharma",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "医疗"
+        ],
+        "price": 45.55,
+        "change": -2.55,
+        "change_pct": -5.3,
+        "high": 48.09,
+        "low": 45.21,
+        "open": 47.9,
+        "prev_close": 48.1,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "000651.SZ",
+        "secid": "0.000651",
+        "name_cn": "格力电器",
+        "name_en": "Gree Electric",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "消费"
+        ],
+        "price": 39.23,
+        "change": -0.39,
+        "change_pct": -0.98,
+        "high": 39.67,
+        "low": 39.16,
+        "open": 39.5,
+        "prev_close": 39.62,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "002475.SZ",
+        "secid": "0.002475",
+        "name_cn": "立讯精密",
+        "name_en": "Luxshare",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "科技"
+        ],
+        "price": 48.89,
+        "change": 1.47,
+        "change_pct": 3.1,
+        "high": 50.35,
+        "low": 47.74,
+        "open": 47.85,
+        "prev_close": 47.42,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "tradingview"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "000001.SS",
+        "secid": "1.000001",
+        "name_cn": "上证指数",
+        "name_en": "SSE Composite",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "指数"
+        ],
+        "price": 3616.04,
+        "change": -6.1,
+        "change_pct": -0.17,
+        "high": 3633.41,
+        "low": 3612.02,
+        "open": 3627.66,
+        "prev_close": 3622.14,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent",
+          "sina"
+        ],
+        "verified": true,
+        "cross_checked": true,
+        "verification_notes": [
+          "多源一致(2个源)"
+        ]
+      },
+      {
+        "symbol": "399001.SZ",
+        "secid": "0.399001",
+        "name_cn": "深证成指",
+        "name_en": "SZSE Component",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "指数"
+        ],
+        "price": 10813.23,
+        "change": 7.04,
+        "change_pct": 0.07,
+        "high": 10930.45,
+        "low": 10800.97,
+        "open": 10853.66,
+        "prev_close": 10806.19,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent"
+        ],
+        "verified": false,
+        "cross_checked": false,
+        "verification_notes": [
+          "单一来源(tencent)，未交叉验证"
+        ]
+      },
+      {
+        "symbol": "399006.SZ",
+        "secid": "0.399006",
+        "name_cn": "创业板指",
+        "name_en": "ChiNext",
+        "market": "cn",
+        "currency": "CNY",
+        "tags": [
+          "指数"
+        ],
+        "price": 2366.47,
+        "change": 7.26,
+        "change_pct": 0.31,
+        "high": 2401.39,
+        "low": 2361.05,
+        "open": 2375.04,
+        "prev_close": 2359.21,
+        "mkt_cap": null,
+        "pe": null,
+        "sources": [
+          "tencent"
+        ],
+        "verified": false,
+        "cross_checked": false,
+        "verification_notes": [
+          "单一来源(tencent)，未交叉验证"
+        ]
+      }
+    ]
+  },
+  "sources_status": {
+    "tencent": {
+      "ok": true,
+      "error": null
+    },
+    "sina": {
+      "ok": true,
+      "error": null
+    },
+    "eastmoney": {
+      "ok": true,
+      "error": null
+    },
+    "yahoo": {
+      "ok": false,
+      "error": null
+    },
+    "tradingview": {
+      "ok": true,
+      "error": null
+    },
+    "investing": {
+      "ok": true,
+      "error": null
+    },
+    "ust_treasury": {
+      "ok": true,
+      "error": null
+    },
+    "cboe_vix": {
+      "ok": true,
+      "error": null
+    }
+  },
+  "signals": {
+    "generated_at": "2026-12-18 01:08:01",
+    "date": "2026-12-16",
+    "macro_overlay": {
+      "risk": 0.55,
+      "risk_level": "高",
+      "components": {
+        "treasury_10y": {
+          "value": 4.99,
+          "risk": 0.75
+        },
+        "curve_spread": {
+          "value": 0.18,
+          "risk": 0.0
+        },
+        "vix": {
+          "value": 23.77,
+          "risk": 0.4
+        }
+      },
+      "active": true
+    },
+    "holdings": [
+      {
+        "symbol": "NVDA",
+        "name_cn": "英伟达",
+        "bars": 2252,
+        "history_note": null,
+        "valid": true,
+        "date": "2026-12-16",
+        "price": 123.28,
+        "change_pct": 3.41,
+        "sub_scores": {
+          "trend_ma": {
+            "score": -1.0,
+            "d20": -12.05,
+            "d50": -30.63,
+            "d200": -38.01
+          },
+          "ma_alignment": {
+            "score": -0.5,
+            "sma50": 177.72,
+            "sma200": 198.89,
+            "cross": null,
+            "cross_days": null
+          },
+          "macd": {
+            "score": 0.032,
+            "macd_line": -15.216,
+            "signal": -15.05,
+            "hist": -0.166,
+            "hist_change": 0.326
+          },
+          "rsi": {
+            "score": 0.679,
+            "rsi": 33.0
+          },
+          "position": {
+            "score": -0.779,
+            "pos52": 0.034,
+            "pct_b": 0.187,
+            "high52": 238.99,
+            "low52": 119.22
+          },
+          "volume": {
+            "score": -0.5,
+            "vol_ratio": 0.84,
+            "obv_trend": -1.0
+          },
+          "relative_strength": {
+            "score": -1.0,
+            "rs20": -15.58,
+            "rs60": -35.89
+          },
+          "atr": {
+            "score": -1.0,
+            "atr_pct": 5.79
+          }
+        },
+        "composite": {
+          "raw": -0.555,
+          "adjusted": -0.403,
+          "signal": "持有偏空",
+          "confidence": 0.403,
+          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        },
+        "signal": "持有偏空",
+        "score": -0.403,
+        "confidence": 0.403,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+      },
+      {
+        "symbol": "GOOGL",
+        "name_cn": "谷歌",
+        "bars": 2252,
+        "history_note": null,
+        "valid": true,
+        "date": "2026-12-16",
+        "price": 266.0,
+        "change_pct": 1.31,
+        "sub_scores": {
+          "trend_ma": {
+            "score": -0.945,
+            "d20": -4.69,
+            "d50": -11.34,
+            "d200": -20.35
+          },
+          "ma_alignment": {
+            "score": -0.5,
+            "sma50": 300.03,
+            "sma200": 333.97,
+            "cross": null,
+            "cross_days": null
+          },
+          "macd": {
+            "score": -0.099,
+            "macd_line": -8.016,
+            "signal": -6.981,
+            "hist": -1.035,
+            "hist_change": -0.015
+          },
+          "rsi": {
+            "score": 0.51,
+            "rsi": 37.2
+          },
+          "position": {
+            "score": -0.787,
+            "pos52": 0.025,
+            "pct_b": 0.189,
+            "high52": 401.96,
+            "low52": 262.57
+          },
+          "volume": {
+            "score": -0.429,
+            "vol_ratio": 0.95,
+            "obv_trend": -0.858
+          },
+          "relative_strength": {
+            "score": -0.5,
+            "rs20": -0.0,
+            "rs60": -14.02
+          },
+          "atr": {
+            "score": -0.371,
+            "atr_pct": 3.43
+          }
+        },
+        "composite": {
+          "raw": -0.437,
+          "adjusted": -0.316,
+          "signal": "持有偏空",
+          "confidence": 0.316,
+          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        },
+        "signal": "持有偏空",
+        "score": -0.316,
+        "confidence": 0.316,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+      },
+      {
+        "symbol": "CRCL",
+        "name_cn": "Circle",
+        "bars": 386,
+        "history_note": "东财 K 线自 2025-06-05 起（约 14 个月），样本偏短",
+        "valid": true,
+        "date": "2026-12-16",
+        "price": 40.71,
+        "change_pct": -0.15,
+        "sub_scores": {
+          "trend_ma": {
+            "score": -1.0,
+            "d20": -13.7,
+            "d50": -36.99,
+            "d200": -51.46
+          },
+          "ma_alignment": {
+            "score": -0.5,
+            "sma50": 64.61,
+            "sma200": 83.86,
+            "cross": null,
+            "cross_days": null
+          },
+          "macd": {
+            "score": 0.183,
+            "macd_line": -6.177,
+            "signal": -6.55,
+            "hist": 0.372,
+            "hist_change": -0.075
+          },
+          "rsi": {
+            "score": 0.882,
+            "rsi": 28.0
+          },
+          "position": {
+            "score": -0.983,
+            "pos52": 0.0,
+            "pct_b": 0.017,
+            "high52": 132.84,
+            "low52": 40.71
+          },
+          "volume": {
+            "score": -0.5,
+            "vol_ratio": 0.87,
+            "obv_trend": -1.0
+          },
+          "relative_strength": {
+            "score": -1.0,
+            "rs20": -20.49,
+            "rs60": -46.78
+          },
+          "atr": {
+            "score": -1.0,
+            "atr_pct": 7.81
+          }
+        },
+        "composite": {
+          "raw": -0.533,
+          "adjusted": -0.386,
+          "signal": "持有偏空",
+          "confidence": 0.386,
+          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        },
+        "signal": "持有偏空",
+        "score": -0.386,
+        "confidence": 0.386,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+      },
+      {
+        "symbol": "SNDK",
+        "name_cn": "闪迪",
+        "bars": 457,
+        "history_note": "2025-02-24 自西部数据分拆上市，样本偏短",
+        "valid": true,
+        "date": "2026-12-16",
+        "price": 92.01,
+        "change_pct": 11.87,
+        "sub_scores": {
+          "trend_ma": {
+            "score": -0.604,
+            "d20": 3.5,
+            "d50": -26.78,
+            "d200": -43.11
+          },
+          "ma_alignment": {
+            "score": -0.5,
+            "sma50": 125.67,
+            "sma200": 161.73,
+            "cross": null,
+            "cross_days": null
+          },
+          "macd": {
+            "score": 0.605,
+            "macd_line": -9.91,
+            "signal": -12.429,
+            "hist": 2.519,
+            "hist_change": 0.388
+          },
+          "rsi": {
+            "score": 0.217,
+            "rsi": 44.6
+          },
+          "position": {
+            "score": -0.143,
+            "pos52": 0.249,
+            "pct_b": 0.609,
+            "high52": 291.88,
+            "low52": 25.85
+          },
+          "volume": {
+            "score": 0.302,
+            "vol_ratio": 0.94,
+            "obv_trend": 0.603
+          },
+          "relative_strength": {
+            "score": -0.768,
+            "rs20": -2.68,
+            "rs60": -50.81
+          },
+          "atr": {
+            "score": -1.0,
+            "atr_pct": 10.23
+          }
+        },
+        "composite": {
+          "raw": -0.258,
+          "adjusted": -0.187,
+          "signal": "持有偏空",
+          "confidence": 0.187,
+          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        },
+        "signal": "持有偏空",
+        "score": -0.187,
+        "confidence": 0.187,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+      }
+    ]
+  },
+  "history_status": {
+    "NVDA": {
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
+    },
+    "GOOGL": {
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
+    },
+    "CRCL": {
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
+    },
+    "SNDK": {
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
+    },
+    "SPX": {
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
+    },
+    "NDX": {
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
+    }
+  },
+  "verification_stats": {
+    "quotes_total": 65,
+    "quotes_verified": 63,
+    "news_total": 77,
+    "news_verified": 0
+  },
+  "watchlist_meta": {
+    "title": "全球市场核心观察清单",
+    "updated": "2026-08-25"
+  }
+}
