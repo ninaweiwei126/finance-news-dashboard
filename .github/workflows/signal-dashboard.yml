@@ -39,14 +39,25 @@ jobs:
       - name: Save previous status
         run: cp signal-dashboard/docs/nvda_googl_status.json "$RUNNER_TEMP/previous_status.json"
       - name: Generate latest signal dashboard
-        run: python signal-dashboard/scripts/run_github_update.py
+        run: |
+          set -o pipefail
+          python signal-dashboard/scripts/run_github_update.py 2>&1 | tee "$RUNNER_TEMP/generate.log"
       - name: Send signal email
+        if: success()
         env:
           MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
           MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
         run: |
           python signal-dashboard/scripts/email_notify.py             --previous "$RUNNER_TEMP/previous_status.json"             --current signal-dashboard/docs/nvda_googl_status.json             ${{ inputs.send_test_email && '--force' || '' }}
+      - name: Send failure email
+        if: failure()
+        env:
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          python signal-dashboard/scripts/email_notify.py --failure --log "$RUNNER_TEMP/generate.log"
       - name: Commit updated dashboard
         run: |
           git config user.name "github-actions[bot]"

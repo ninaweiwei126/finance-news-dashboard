@@ -19,7 +19,7 @@ engine.BACKTEST_CSV = DOCS / "nvda_googl_5y_backtest_trades.csv"
 engine.APP_TITLE = "NVDA + GOOGL 每日信号"
 engine.APP_SHORT_TITLE = "NVDA/GOOGL"
 engine.APP_SUBTITLE = "NVDA 通用 10% · GOOGL 20% 大调整"
-engine.APP_FOOTER = "NVDA 使用 10% 回撤规则；GOOGL 使用 20% + MA200 + 放量规则。数据源 Nasdaq，不构成投资建议。"
+engine.APP_FOOTER = "NVDA 使用 10% 回撤规则；GOOGL 使用 20% + MA200 + 放量规则。数据源 Nasdaq / 东方财富（自动切换），不构成投资建议。"
 engine.MANIFEST_FILE = "nvda-googl-manifest.webmanifest"
 engine.SW_FILE = "nvda-googl-sw.js"
 engine.run_once()

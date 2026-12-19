@@ -7,7 +7,7 @@ import json
 import sys
 import time
 from collections import OrderedDict
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -32,7 +32,7 @@ BACKTEST_CSV = BASE / "market_5y_backtest_trades.csv"
 APP_TITLE = "多标的 10% + KDJ 信号"
 APP_SHORT_TITLE = "市场信号"
 APP_SUBTITLE = "NVDA · TSLA · GOOGL · META · QQQ"
-APP_FOOTER = "各标的按各自策略窗口：GOOGL 使用 20% 大调整规则，其余标的默认使用 10% 回撤规则。数据源 Nasdaq，不构成投资建议。"
+APP_FOOTER = "各标的按各自策略窗口：GOOGL 使用 20% 大调整规则，其余标的默认使用 10% 回撤规则。数据源 Nasdaq / 东方财富（自动切换），不构成投资建议。"
 MANIFEST_FILE = "market-manifest.webmanifest"
 SW_FILE = "market-sw.js"
 LOOKBACK_DAYS = 60
@@ -48,11 +48,39 @@ HEADERS = {
     "Accept": "application/json, text/plain, */*",
 }
 
+NASDAQ_HISTORY_URL = "https://api.nasdaq.com/api/quote/{symbol}/historical"
+NASDAQ_QUOTE_URL = "https://api.nasdaq.com/api/quote/{symbol}/info"
+EASTMONEY_KLINE_URL = "https://push2his.eastmoney.com/api/qt/stock/kline/get"
+EASTMONEY_QUOTE_URL = "https://push2.eastmoney.com/api/qt/stock/get"
+EASTMONEY_SECIDS = {
+    "NVDA": "105.NVDA", "GOOGL": "105.GOOGL", "GOOG": "105.GOOG",
+    "TSLA": "105.TSLA", "META": "105.META", "QQQ": "105.QQQ",
+    "AAPL": "105.AAPL", "MSFT": "105.MSFT", "AMZN": "105.AMZN", "SPY": "105.SPY",
+}
+# 仓库根目录 data/history/klines/<symbol>.json（daily-collect 工作流每日更新）
+REPO_KLINES_DIR = Path(__file__).resolve().parents[2] / "data" / "history" / "klines"
 
-def fetch_json(url: str, referer: str) -> dict:
-    headers = {**HEADERS, "Referer": referer}
-    with urlopen(Request(url, headers=headers), timeout=30) as response:
-        return json.loads(response.read().decode("utf-8"))
+
+def fetch_json(url: str, referer: str = "", timeout: int = 20, retries: int = 3) -> dict:
+    """GET JSON，带重试与退避。全部失败后抛出最后一次异常。"""
+    last_error: Exception | None = None
+    for attempt in range(1, retries + 1):
+        headers = dict(HEADERS)
+        if referer:
+            headers["Referer"] = referer
+        try:
+            with urlopen(Request(url, headers=headers), timeout=timeout) as response:
+                return json.loads(response.read().decode("utf-8"))
+        except Exception as exc:  # noqa: BLE001 - 传输/解析错误均重试
+            last_error = exc
+            print(
+                f"[fetch] attempt {attempt}/{retries} failed ({type(exc).__name__}: {exc}) {url.split('?')[0]}",
+                file=sys.stderr,
+                flush=True,
+            )
+            if attempt < retries:
+                time.sleep(2 * attempt)
+    raise last_error if last_error else RuntimeError(f"fetch failed: {url}")
 
 
 def parse_money(value: object) -> float | None:
@@ -67,14 +95,15 @@ def parse_money(value: object) -> float | None:
         return None
 
 
-def fetch_history(spec: dict, start: date, end: date) -> list[dict]:
+# ---------- 数据源 1：Nasdaq（主） ----------
+def _fetch_history_nasdaq(spec: dict, start: date, end: date) -> list[dict]:
     symbol, asset = spec["symbol"], spec["asset"]
     url = (
-        f"https://api.nasdaq.com/api/quote/{symbol}/historical"
+        f"{NASDAQ_HISTORY_URL.format(symbol=symbol)}"
         f"?assetclass={asset}&fromdate={start.isoformat()}&todate={end.isoformat()}&limit=3000"
     )
     referer = f"https://www.nasdaq.com/market-activity/{'etf' if asset == 'etf' else 'stocks'}/{symbol.lower()}/historical"
-    payload = fetch_json(url, referer)
+    payload = fetch_json(url, referer, timeout=10, retries=2)
     rows = (((payload.get("data") or {}).get("tradesTable") or {}).get("rows") or [])
     bars = []
     for row in rows:
@@ -94,11 +123,11 @@ def fetch_history(spec: dict, start: date, end: date) -> list[dict]:
     return bars
 
 
-def fetch_quote(spec: dict) -> dict:
+def _fetch_quote_nasdaq(spec: dict) -> dict:
     symbol, asset = spec["symbol"], spec["asset"]
-    url = f"https://api.nasdaq.com/api/quote/{symbol}/info?assetclass={asset}"
+    url = f"{NASDAQ_QUOTE_URL.format(symbol=symbol)}?assetclass={asset}"
     referer = f"https://www.nasdaq.com/market-activity/{'etf' if asset == 'etf' else 'stocks'}/{symbol.lower()}"
-    payload = fetch_json(url, referer)
+    payload = fetch_json(url, referer, timeout=10, retries=2)
     data = payload.get("data") or {}
     primary = data.get("primaryData") or {}
     timestamp = None
@@ -115,6 +144,152 @@ def fetch_quote(spec: dict) -> dict:
         "market_status": data.get("marketStatus"),
         "volume": int(parse_money(primary.get("volume")) or 0),
     }
+
+
+# ---------- 数据源 2：东方财富（备用，GitHub Actions 里实测可用） ----------
+def _fetch_history_eastmoney(spec: dict, start: date, end: date) -> list[dict]:
+    secid = EASTMONEY_SECIDS.get(spec["symbol"])
+    if not secid:
+        raise ValueError(f"no Eastmoney secid for {spec['symbol']}")
+    url = (
+        f"{EASTMONEY_KLINE_URL}?secid={secid}&fields1=f1,f2,f3,f4,f5,f6"
+        f"&fields2=f51,f52,f53,f54,f55,f56,f57,f58&klt=101&fqt=1"
+        f"&beg={start.strftime('%Y%m%d')}&end={end.strftime('%Y%m%d')}"
+    )
+    payload = fetch_json(url, "https://quote.eastmoney.com/", timeout=20, retries=3)
+    lines = ((payload.get("data") or {}).get("klines") or [])
+    bars = []
+    for line in lines:
+        parts = line.split(",")
+        if len(parts) < 7:
+            continue
+        try:
+            bars.append({
+                "date": date.fromisoformat(parts[0]),
+                "open": float(parts[1]),
+                "close": float(parts[2]),
+                "high": float(parts[3]),
+                "low": float(parts[4]),
+                "volume": int(float(parts[5])),
+            })
+        except (TypeError, ValueError):
+            continue
+    bars.sort(key=lambda item: item["date"])
+    return bars
+
+
+def _fetch_quote_eastmoney(spec: dict) -> dict:
+    secid = EASTMONEY_SECIDS.get(spec["symbol"])
+    if not secid:
+        raise ValueError(f"no Eastmoney secid for {spec['symbol']}")
+    url = (
+        f"{EASTMONEY_QUOTE_URL}?secid={secid}"
+        f"&fields=f43,f57,f58,f60,f169,f170,f44,f45,f46,f47,f48,f86&fltt=2"
+    )
+    payload = fetch_json(url, "https://quote.eastmoney.com/", timeout=20, retries=2)
+    data = payload.get("data") or {}
+    price = parse_money(data.get("f43"))
+    if price is None:
+        raise ValueError("empty Eastmoney quote")
+    timestamp = None
+    raw_ts = parse_money(data.get("f86"))
+    if raw_ts:
+        timestamp = datetime.fromtimestamp(int(raw_ts), tz=timezone.utc).date()
+    return {
+        "price": price,
+        "timestamp": timestamp,
+        "is_realtime": False,
+        "market_status": "Eastmoney delayed quote",
+        "volume": int(parse_money(data.get("f47")) or 0),
+    }
+
+
+# ---------- 数据源 3：仓库内 K 线文件（最后兜底，无需外网） ----------
+def _fetch_history_repo_file(spec: dict, start: date, end: date) -> list[dict]:
+    path = REPO_KLINES_DIR / f"{spec['symbol']}.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    bars = []
+    for row in payload.get("bars", []):
+        try:
+            bar_date = date.fromisoformat(row["date"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not (start <= bar_date <= end):
+            continue
+        bars.append({
+            "date": bar_date,
+            "open": float(row["open"]),
+            "high": float(row["high"]),
+            "low": float(row["low"]),
+            "close": float(row["close"]),
+            "volume": int(float(row.get("volume") or 0)),
+        })
+    bars.sort(key=lambda item: item["date"])
+    return bars
+
+
+_NASDAQ_UNAVAILABLE = False
+
+
+def _mark_nasdaq_unavailable() -> None:
+    global _NASDAQ_UNAVAILABLE
+    if not _NASDAQ_UNAVAILABLE:
+        print("[warn] Nasdaq unavailable; skipping it for the rest of this run", file=sys.stderr, flush=True)
+    _NASDAQ_UNAVAILABLE = True
+
+
+HISTORY_SOURCES = (
+    ("nasdaq", _fetch_history_nasdaq),
+    ("eastmoney", _fetch_history_eastmoney),
+    ("repo-klines", _fetch_history_repo_file),
+)
+QUOTE_SOURCES = (
+    ("nasdaq", _fetch_quote_nasdaq),
+    ("eastmoney", _fetch_quote_eastmoney),
+)
+
+
+def fetch_history(spec: dict, start: date, end: date) -> list[dict]:
+    """按 Nasdaq -> 东方财富 -> 仓库 K 线 顺序取历史，任一源成功即返回。"""
+    errors = []
+    for name, fetcher in HISTORY_SOURCES:
+        if name == "nasdaq" and _NASDAQ_UNAVAILABLE:
+            errors.append("nasdaq: skipped (unavailable)")
+            continue
+        try:
+            bars = fetcher(spec, start, end)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{name}: {type(exc).__name__}: {exc}")
+            print(f"[warn] {spec['symbol']} history source '{name}' failed: {type(exc).__name__}: {exc}", file=sys.stderr, flush=True)
+            if name == "nasdaq":
+                _mark_nasdaq_unavailable()
+            continue
+        if bars:
+            if name != "nasdaq":
+                print(f"[fallback] {spec['symbol']} history from {name} ({len(bars)} bars)", flush=True)
+            return bars
+        errors.append(f"{name}: empty result")
+    raise RuntimeError(f"All history sources failed for {spec['symbol']}: " + " | ".join(errors))
+
+
+def fetch_quote(spec: dict) -> dict:
+    """按 Nasdaq -> 东方财富 顺序取最新价；全部失败返回空 dict（沿用历史最后收盘价）。"""
+    for name, fetcher in QUOTE_SOURCES:
+        if name == "nasdaq" and _NASDAQ_UNAVAILABLE:
+            continue
+        try:
+            quote = fetcher(spec)
+        except Exception as exc:  # noqa: BLE001
+            print(f"[warn] {spec['symbol']} quote source '{name}' failed: {type(exc).__name__}: {exc}", file=sys.stderr, flush=True)
+            if name == "nasdaq":
+                _mark_nasdaq_unavailable()
+            continue
+        if quote and quote.get("price") is not None:
+            if name != "nasdaq":
+                print(f"[fallback] {spec['symbol']} quote from {name}", flush=True)
+            return quote
+    print(f"[warn] {spec['symbol']} all quote sources failed; using last close from history", file=sys.stderr, flush=True)
+    return {}
 
 
 def append_quote_bar(bars: list[dict], quote: dict) -> list[dict]:
