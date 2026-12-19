@@ -4,7 +4,7 @@
     "name": "NVIDIA",
     "asset": "stocks",
     "date": "2026-12-18",
-    "updated_at": "2026-12-19 22:45:12 CST",
+    "updated_at": "2026-12-19 14:50:56 UTC",
     "price": 141.22,
     "is_realtime": false,
     "market_status": "Eastmoney delayed quote",
@@ -2148,8 +2148,8 @@
         "timeouts": 1,
         "win_rate": 54.666666666666664,
         "invalid_rate": 45.33333333333333,
-        "avg_return": 1.3890850934418548,
-        "avg_mfe": 8.383012521640326,
+        "avg_return": 1.3890850934418546,
+        "avg_mfe": 8.383012521640325,
         "worst_mae": -21.739678140648124,
         "trades": [
           {
@@ -3455,7 +3455,7 @@
         "timeouts": 0,
         "win_rate": 42.42424242424242,
         "invalid_rate": 57.57575757575758,
-        "avg_return": -1.4277324271981762,
+        "avg_return": -1.4277324271981766,
         "avg_mfe": 7.662858511100584,
         "worst_mae": -16.22578706486062,
         "trades": [
@@ -4048,8 +4048,8 @@
         "timeouts": 0,
         "win_rate": 50.0,
         "invalid_rate": 50.0,
-        "avg_return": 1.0598823217904192,
-        "avg_mfe": 7.219226544475625,
+        "avg_return": 1.0598823217904194,
+        "avg_mfe": 7.2192265444756245,
         "worst_mae": -18.070218512153204,
         "trades": [
           {
@@ -4182,7 +4182,7 @@
     "name": "Google",
     "asset": "stocks",
     "date": "2026-12-18",
-    "updated_at": "2026-12-19 22:45:14 CST",
+    "updated_at": "2026-12-19 14:51:01 UTC",
     "price": 282.49,
     "is_realtime": false,
     "market_status": "Eastmoney delayed quote",
@@ -4964,7 +4964,7 @@
         "timeouts": 0,
         "win_rate": 100.0,
         "invalid_rate": 0.0,
-        "avg_return": 10.619222723817321,
+        "avg_return": 10.619222723817323,
         "avg_mfe": 11.448553423785729,
         "worst_mae": -3.515702808578458,
         "trades": [
