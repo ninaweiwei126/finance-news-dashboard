@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19 01:02:26",
+  "generated_at": "2026-12-20 00:22:39",
   "date": "2026-12-18",
   "macro_overlay": {
-    "risk": 0.55,
-    "risk_level": "高",
+    "risk": 0.483,
+    "risk_level": "中高",
     "components": {
       "treasury_10y": {
         "value": 4.98,
@@ -14,8 +14,8 @@
         "risk": 0.0
       },
       "vix": {
-        "value": 20.38,
-        "risk": 0.4
+        "value": 17.39,
+        "risk": 0.2
       }
     },
     "active": true
@@ -65,7 +65,7 @@
         "volume": {
           "score": -0.131,
           "vol_ratio": 0.96,
-          "obv_trend": -0.262
+          "obv_trend": -0.261
         },
         "relative_strength": {
           "score": -0.984,
@@ -79,15 +79,15 @@
       },
       "composite": {
         "raw": -0.374,
-        "adjusted": -0.271,
+        "adjusted": -0.284,
         "signal": "持有偏空",
-        "confidence": 0.271,
-        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        "confidence": 0.284,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
       },
       "signal": "持有偏空",
-      "score": -0.271,
-      "confidence": 0.271,
-      "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+      "score": -0.284,
+      "confidence": 0.284,
+      "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
     },
     {
       "symbol": "GOOGL",
@@ -147,15 +147,15 @@
       },
       "composite": {
         "raw": -0.219,
-        "adjusted": -0.159,
+        "adjusted": -0.166,
         "signal": "持有偏空",
-        "confidence": 0.159,
-        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        "confidence": 0.166,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
       },
       "signal": "持有偏空",
-      "score": -0.159,
-      "confidence": 0.159,
-      "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+      "score": -0.166,
+      "confidence": 0.166,
+      "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
     },
     {
       "symbol": "CRCL",
@@ -201,7 +201,7 @@
         "volume": {
           "score": -0.167,
           "vol_ratio": 0.98,
-          "obv_trend": -0.335
+          "obv_trend": -0.334
         },
         "relative_strength": {
           "score": -1.0,
@@ -215,15 +215,15 @@
       },
       "composite": {
         "raw": -0.403,
-        "adjusted": -0.292,
+        "adjusted": -0.305,
         "signal": "持有偏空",
-        "confidence": 0.292,
-        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        "confidence": 0.305,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
       },
       "signal": "持有偏空",
-      "score": -0.292,
-      "confidence": 0.292,
-      "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+      "score": -0.305,
+      "confidence": 0.305,
+      "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
     },
     {
       "symbol": "SNDK",
@@ -283,15 +283,15 @@
       },
       "composite": {
         "raw": -0.292,
-        "adjusted": -0.211,
+        "adjusted": -0.221,
         "signal": "持有偏空",
-        "confidence": 0.211,
-        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        "confidence": 0.221,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
       },
       "signal": "持有偏空",
-      "score": -0.211,
-      "confidence": 0.211,
-      "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+      "score": -0.221,
+      "confidence": 0.221,
+      "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
     }
   ]
 }

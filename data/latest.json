@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19 00:57:56",
-  "title": "2026-12-19 全球市场金融资讯日报",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20 00:17:36",
+  "title": "2026-12-20 全球市场金融资讯日报",
   "market_overview": [
     {
       "symbol": "000001.SS",
@@ -138,12 +138,78 @@
       "spread_10y_2y": 0.17
     },
     "vix": {
-      "date": "2026-12-17",
-      "close": 20.38,
-      "change_1d": -3.39
+      "date": "2026-12-18",
+      "close": 17.39,
+      "change_1d": -2.99
     }
   },
-  "top5": [],
+  "top5": [
+    {
+      "rank": 1,
+      "title": "特朗普：美国不生产芯片 芯片是中国生产的 讨论不把芯片卖给生产芯片的地方“相当荒唐”",
+      "summary": "当地时间12月18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”此前，12月15日，特朗普曾表示，美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。",
+      "time": "2026-12-20 00:04:00",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612193959760572.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 4.49,
+      "verified": true
+    },
+    {
+      "rank": 2,
+      "title": "美民主党拟在新一届国会优先推动AI监管立法",
+      "summary": "【美民主党拟在新一届国会优先推动AI监管立法】美国国会参议院民主党领袖查克·舒默18日表示，为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。",
+      "time": "2026-12-20 00:19:33",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612193959764762.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 3.5,
+      "verified": true
+    },
+    {
+      "rank": 3,
+      "title": "美伊局势突变！美军曝出大动作！",
+      "summary": "中东局势有新消息传来！据央视新闻报道，当地时间19日，伊朗伊斯兰革命卫队海军表示，当天凌晨，两艘在霍尔木兹海峡未经授权的航线上行驶的油轮触雷后发生爆炸，并燃起大火。其中一艘油轮位于盖奈姆岛以北海域，另一艘则位于霍尔木兹海峡以东海域。报告显示，这两艘船只目前仍在燃烧。革命卫队海军发出明确警告称，伊方已通过官方通告和无线电广播，反复向过往船只传达海上航行规范及安全须知。",
+      "time": "2026-12-20 00:29:30",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612193959787430.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 3.5,
+      "verified": true
+    },
+    {
+      "rank": 4,
+      "title": "起底汽检行业隐秘规则：两个月前的第三方报告为何与调查结果截然不同",
+      "summary": "一份三部门联合调查结果，震动整个汽车行业。12月19日，工信部、中央网信办、市场监管总局联合调查组公布尊界V800事件调查结论：制动踏板支架断裂，根源在于江淮汽车在同平台车型基础上修改制动踏板总成时，没有充分评估结构改动带来的承载风险，支架结构强度设计存在缺陷。这和两个多月前尊界公布的第三方检测结论形成鲜明反差。",
+      "time": "2026-12-20 00:44:54",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612193959785153.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 3.5,
+      "verified": true
+    },
+    {
+      "rank": 5,
+      "title": "孟加拉国安全部队与前总理哈西娜支持者冲突 致5人死亡",
+      "summary": "【孟加拉国安全部队与前总理哈西娜支持者冲突 致5人死亡】当地时间19日，孟加拉国安全部队在该国中部与前总理哈西娜的支持者发生冲突，造成5人死亡、50多人受伤。",
+      "time": "2026-12-20 01:10:36",
+      "source": "eastmoney",
+      "sub_source": "东方财富",
+      "url": "https://finance.eastmoney.com/a/202612203959792358.html",
+      "related_symbols": [],
+      "related_names": [],
+      "score": 3.5,
+      "verified": true
+    }
+  ],
   "market_movers": {
     "us": {
       "top_gainers": [
@@ -338,13 +404,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -369,13 +434,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -400,13 +464,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -431,13 +494,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -462,13 +524,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -493,13 +554,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -524,13 +584,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -555,13 +614,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -585,13 +643,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "tradingview"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -616,13 +673,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -676,13 +732,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "tradingview"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -706,13 +761,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "tradingview"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -736,13 +790,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "tradingview"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -796,13 +849,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "tradingview"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -826,13 +878,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "tradingview"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -856,13 +907,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "tradingview"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -886,13 +936,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "tradingview"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -916,13 +965,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "tradingview"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -947,13 +995,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1038,13 +1085,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1611,13 +1657,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
-        "verified": false,
+        "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源涨跌幅偏差1.73pp超过容忍"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1642,13 +1687,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1673,13 +1717,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1704,13 +1747,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1735,13 +1777,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1766,13 +1807,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1797,13 +1837,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1828,13 +1867,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1859,13 +1897,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1890,13 +1927,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1921,13 +1957,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1952,13 +1987,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -1983,13 +2017,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -2014,13 +2047,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -2045,13 +2077,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -2076,13 +2107,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -2107,13 +2137,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -2138,13 +2167,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -2169,13 +2197,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -2200,13 +2227,12 @@
         "sources": [
           "tencent",
           "sina",
-          "eastmoney",
-          "tradingview"
+          "eastmoney"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(4个源)"
+          "多源一致(3个源)"
         ]
       },
       {
@@ -2319,7 +2345,7 @@
       "error": null
     },
     "tradingview": {
-      "ok": true,
+      "ok": false,
       "error": null
     },
     "investing": {
@@ -2336,11 +2362,11 @@
     }
   },
   "signals": {
-    "generated_at": "2026-12-19 01:02:26",
+    "generated_at": "2026-12-20 00:22:39",
     "date": "2026-12-18",
     "macro_overlay": {
-      "risk": 0.55,
-      "risk_level": "高",
+      "risk": 0.483,
+      "risk_level": "中高",
       "components": {
         "treasury_10y": {
           "value": 4.98,
@@ -2351,8 +2377,8 @@
           "risk": 0.0
         },
         "vix": {
-          "value": 20.38,
-          "risk": 0.4
+          "value": 17.39,
+          "risk": 0.2
         }
       },
       "active": true
@@ -2402,7 +2428,7 @@
           "volume": {
             "score": -0.131,
             "vol_ratio": 0.96,
-            "obv_trend": -0.262
+            "obv_trend": -0.261
           },
           "relative_strength": {
             "score": -0.984,
@@ -2416,15 +2442,15 @@
         },
         "composite": {
           "raw": -0.374,
-          "adjusted": -0.271,
+          "adjusted": -0.284,
           "signal": "持有偏空",
-          "confidence": 0.271,
-          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+          "confidence": 0.284,
+          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
         },
         "signal": "持有偏空",
-        "score": -0.271,
-        "confidence": 0.271,
-        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        "score": -0.284,
+        "confidence": 0.284,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
       },
       {
         "symbol": "GOOGL",
@@ -2484,15 +2510,15 @@
         },
         "composite": {
           "raw": -0.219,
-          "adjusted": -0.159,
+          "adjusted": -0.166,
           "signal": "持有偏空",
-          "confidence": 0.159,
-          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+          "confidence": 0.166,
+          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
         },
         "signal": "持有偏空",
-        "score": -0.159,
-        "confidence": 0.159,
-        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        "score": -0.166,
+        "confidence": 0.166,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
       },
       {
         "symbol": "CRCL",
@@ -2538,7 +2564,7 @@
           "volume": {
             "score": -0.167,
             "vol_ratio": 0.98,
-            "obv_trend": -0.335
+            "obv_trend": -0.334
           },
           "relative_strength": {
             "score": -1.0,
@@ -2552,15 +2578,15 @@
         },
         "composite": {
           "raw": -0.403,
-          "adjusted": -0.292,
+          "adjusted": -0.305,
           "signal": "持有偏空",
-          "confidence": 0.292,
-          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+          "confidence": 0.305,
+          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
         },
         "signal": "持有偏空",
-        "score": -0.292,
-        "confidence": 0.292,
-        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        "score": -0.305,
+        "confidence": 0.305,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
       },
       {
         "symbol": "SNDK",
@@ -2620,15 +2646,15 @@
         },
         "composite": {
           "raw": -0.292,
-          "adjusted": -0.211,
+          "adjusted": -0.221,
           "signal": "持有偏空",
-          "confidence": 0.211,
-          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+          "confidence": 0.221,
+          "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
         },
         "signal": "持有偏空",
-        "score": -0.211,
-        "confidence": 0.211,
-        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
+        "score": -0.221,
+        "confidence": 0.221,
+        "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓"
       }
     ]
   },
@@ -2666,9 +2692,9 @@
   },
   "verification_stats": {
     "quotes_total": 65,
-    "quotes_verified": 63,
-    "news_total": 79,
-    "news_verified": 0
+    "quotes_verified": 64,
+    "news_total": 75,
+    "news_verified": 12
   },
   "watchlist_meta": {
     "title": "全球市场核心观察清单",
