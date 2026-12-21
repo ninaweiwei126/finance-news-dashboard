@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20 00:17:36",
-  "title": "2026-12-20 全球市场金融资讯日报",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21 00:50:54",
+  "title": "2026-12-21 全球市场金融资讯日报",
   "market_overview": [
     {
       "symbol": "000001.SS",
@@ -38,7 +38,7 @@
       "price": 2338.39,
       "change_pct": -1.19,
       "change": -28.08,
-      "verified": true,
+      "verified": false,
       "sources": [
         "tencent",
         "sina",
@@ -146,67 +146,32 @@
   "top5": [
     {
       "rank": 1,
-      "title": "特朗普：美国不生产芯片 芯片是中国生产的 讨论不把芯片卖给生产芯片的地方“相当荒唐”",
-      "summary": "当地时间12月18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”此前，12月15日，特朗普曾表示，美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。",
-      "time": "2026-12-20 00:04:00",
+      "title": "商务部部署2027年重点任务：优化消费品以旧换新政策 加快培育四类消费新增长点",
+      "summary": "【商务部部署2027年重点任务：优化消费品以旧换新政策 加快培育四类消费新增长点】12月20日，商务部召开党组扩大会议，总结2026年工作，研究部署2027年重点任务，传达落实中央经济工作会议精神。商务部党组书记、部长王文涛主持会议并讲话。会议提出，要把实施扩大内需战略和就业优先战略摆在突出位置，推动消费扩容提质，优化消费品以旧换新政策，实施零售业创新提升工程，加快培育银发经济、体验消费、文旅康养、家政服务等消费增长点。",
+      "time": "2026-12-21 00:02:32",
       "source": "eastmoney",
       "sub_source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612193959760572.html",
+      "url": "https://finance.eastmoney.com/a/202612203959914262.html",
       "related_symbols": [],
       "related_names": [],
-      "score": 4.49,
+      "score": 3.46,
       "verified": true
     },
     {
       "rank": 2,
-      "title": "美民主党拟在新一届国会优先推动AI监管立法",
-      "summary": "【美民主党拟在新一届国会优先推动AI监管立法】美国国会参议院民主党领袖查克·舒默18日表示，为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。",
-      "time": "2026-12-20 00:19:33",
+      "title": "十大券商策略：变盘窗口临近！捕捉科技大级别买点 红利底仓坚守",
+      "summary": "【十大券商策略：变盘窗口临近！捕捉科技大级别买点 红利底仓坚守】中信证券：捕捉科技板块的大级别买点；华泰证券：圣诞行情或提供港股短期修复机会；中信建投：当前最清晰的线索是资产荒；申万宏源：AI应用端会产出最强主题，关注岁末年初反弹延伸；银河证券：短期行情偏向震荡轮动，继续沿用杠铃思路配置。",
+      "time": "2026-12-21 00:03:00",
       "source": "eastmoney",
       "sub_source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612193959764762.html",
-      "related_symbols": [],
-      "related_names": [],
-      "score": 3.5,
-      "verified": true
-    },
-    {
-      "rank": 3,
-      "title": "美伊局势突变！美军曝出大动作！",
-      "summary": "中东局势有新消息传来！据央视新闻报道，当地时间19日，伊朗伊斯兰革命卫队海军表示，当天凌晨，两艘在霍尔木兹海峡未经授权的航线上行驶的油轮触雷后发生爆炸，并燃起大火。其中一艘油轮位于盖奈姆岛以北海域，另一艘则位于霍尔木兹海峡以东海域。报告显示，这两艘船只目前仍在燃烧。革命卫队海军发出明确警告称，伊方已通过官方通告和无线电广播，反复向过往船只传达海上航行规范及安全须知。",
-      "time": "2026-12-20 00:29:30",
-      "source": "eastmoney",
-      "sub_source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612193959787430.html",
-      "related_symbols": [],
-      "related_names": [],
-      "score": 3.5,
-      "verified": true
-    },
-    {
-      "rank": 4,
-      "title": "起底汽检行业隐秘规则：两个月前的第三方报告为何与调查结果截然不同",
-      "summary": "一份三部门联合调查结果，震动整个汽车行业。12月19日，工信部、中央网信办、市场监管总局联合调查组公布尊界V800事件调查结论：制动踏板支架断裂，根源在于江淮汽车在同平台车型基础上修改制动踏板总成时，没有充分评估结构改动带来的承载风险，支架结构强度设计存在缺陷。这和两个多月前尊界公布的第三方检测结论形成鲜明反差。",
-      "time": "2026-12-20 00:44:54",
-      "source": "eastmoney",
-      "sub_source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612193959785153.html",
-      "related_symbols": [],
-      "related_names": [],
-      "score": 3.5,
-      "verified": true
-    },
-    {
-      "rank": 5,
-      "title": "孟加拉国安全部队与前总理哈西娜支持者冲突 致5人死亡",
-      "summary": "【孟加拉国安全部队与前总理哈西娜支持者冲突 致5人死亡】当地时间19日，孟加拉国安全部队在该国中部与前总理哈西娜的支持者发生冲突，造成5人死亡、50多人受伤。",
-      "time": "2026-12-20 01:10:36",
-      "source": "eastmoney",
-      "sub_source": "东方财富",
-      "url": "https://finance.eastmoney.com/a/202612203959792358.html",
-      "related_symbols": [],
-      "related_names": [],
-      "score": 3.5,
+      "url": "https://finance.eastmoney.com/a/202612203959909781.html",
+      "related_symbols": [
+        "600030.SS"
+      ],
+      "related_names": [
+        "中信证券"
+      ],
+      "score": 5.46,
       "verified": true
     }
   ],
@@ -702,13 +667,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -819,13 +783,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1054,13 +1017,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1656,13 +1618,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -1719,10 +1680,10 @@
           "sina",
           "eastmoney"
         ],
-        "verified": true,
+        "verified": false,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源涨跌幅偏差1.28pp超过容忍"
         ]
       },
       {
@@ -1986,13 +1947,12 @@
         "pe": null,
         "sources": [
           "tencent",
-          "sina",
-          "eastmoney"
+          "sina"
         ],
         "verified": true,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源一致(2个源)"
         ]
       },
       {
@@ -2109,10 +2069,10 @@
           "sina",
           "eastmoney"
         ],
-        "verified": true,
+        "verified": false,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源涨跌幅偏差1.57pp超过容忍"
         ]
       },
       {
@@ -2139,10 +2099,10 @@
           "sina",
           "eastmoney"
         ],
-        "verified": true,
+        "verified": false,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源涨跌幅偏差1.90pp超过容忍"
         ]
       },
       {
@@ -2319,10 +2279,10 @@
           "sina",
           "eastmoney"
         ],
-        "verified": true,
+        "verified": false,
         "cross_checked": true,
         "verification_notes": [
-          "多源一致(3个源)"
+          "多源涨跌幅偏差1.19pp超过容忍"
         ]
       }
     ]
@@ -2362,7 +2322,7 @@
     }
   },
   "signals": {
-    "generated_at": "2026-12-20 00:22:39",
+    "generated_at": "2026-12-21 00:57:45",
     "date": "2026-12-18",
     "macro_overlay": {
       "risk": 0.483,
@@ -2660,41 +2620,41 @@
   },
   "history_status": {
     "NVDA": {
-      "ok": true,
-      "bars": 2254,
-      "latest": "2026-12-18"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     },
     "GOOGL": {
-      "ok": true,
-      "bars": 2254,
-      "latest": "2026-12-18"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     },
     "CRCL": {
-      "ok": true,
-      "bars": 388,
-      "latest": "2026-12-18"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     },
     "SNDK": {
-      "ok": true,
-      "bars": 459,
-      "latest": "2026-12-18"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     },
     "SPX": {
-      "ok": true,
-      "bars": 2254,
-      "latest": "2026-12-18"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     },
     "NDX": {
-      "ok": true,
-      "bars": 2254,
-      "latest": "2026-12-18"
+      "ok": false,
+      "error": "Expecting value: line 1 column 1 (char 0)",
+      "bars": 0
     }
   },
   "verification_stats": {
     "quotes_total": 65,
-    "quotes_verified": 64,
+    "quotes_verified": 60,
     "news_total": 75,
-    "news_verified": 12
+    "news_verified": 2
   },
   "watchlist_meta": {
     "title": "全球市场核心观察清单",
