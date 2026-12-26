@@ -4,10 +4,10 @@
     "name": "NVIDIA",
     "asset": "stocks",
     "date": "2026-12-24",
-    "updated_at": "2026-12-25 12:53:17 UTC",
+    "updated_at": "2026-12-26 08:57:52 UTC",
     "price": 141.83,
     "is_realtime": false,
-    "market_status": null,
+    "market_status": "Eastmoney delayed quote",
     "lookback_days": 60,
     "reference_high": 243.12,
     "reference_high_date": "2026-10-06",
@@ -4173,7 +4173,7 @@
           }
         ]
       },
-      "period_start": "2021-12-24",
+      "period_start": "2021-12-25",
       "period_end": "2026-12-24"
     }
   },
@@ -4182,10 +4182,10 @@
     "name": "Google",
     "asset": "stocks",
     "date": "2026-12-24",
-    "updated_at": "2026-12-25 12:53:30 UTC",
+    "updated_at": "2026-12-26 08:57:55 UTC",
     "price": 292.91,
     "is_realtime": false,
-    "market_status": null,
+    "market_status": "Eastmoney delayed quote",
     "lookback_days": 252,
     "reference_high": 407.95,
     "reference_high_date": "2026-05-18",
@@ -5172,7 +5172,7 @@
           }
         ]
       },
-      "period_start": "2021-12-24",
+      "period_start": "2021-12-25",
       "period_end": "2026-12-24"
     }
   }
