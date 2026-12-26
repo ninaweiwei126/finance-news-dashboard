@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25 02:01:25",
+  "generated_at": "2026-12-26 02:00:24",
   "date": "2026-12-24",
   "macro_overlay": {
-    "risk": 0.622,
+    "risk": 0.556,
     "risk_level": "高",
     "components": {
       "treasury_10y": {
@@ -14,8 +14,8 @@
         "risk": 0.0
       },
       "vix": {
-        "value": 15.68,
-        "risk": 0.2
+        "value": 14.82,
+        "risk": 0.0
       }
     },
     "active": true
@@ -79,14 +79,14 @@
       },
       "composite": {
         "raw": -0.334,
-        "adjusted": -0.23,
+        "adjusted": -0.241,
         "signal": "持有偏空",
-        "confidence": 0.23,
+        "confidence": 0.241,
         "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
       },
       "signal": "持有偏空",
-      "score": -0.23,
-      "confidence": 0.23,
+      "score": -0.241,
+      "confidence": 0.241,
       "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
     },
     {
@@ -147,14 +147,14 @@
       },
       "composite": {
         "raw": -0.064,
-        "adjusted": -0.044,
+        "adjusted": -0.046,
         "signal": "观望",
-        "confidence": 0.044,
+        "confidence": 0.046,
         "action_tip": "信号中性：多空不明显，等待方向明朗（宏观风险较高，建议控制整体仓位）"
       },
       "signal": "观望",
-      "score": -0.044,
-      "confidence": 0.044,
+      "score": -0.046,
+      "confidence": 0.046,
       "action_tip": "信号中性：多空不明显，等待方向明朗（宏观风险较高，建议控制整体仓位）"
     },
     {
@@ -215,14 +215,14 @@
       },
       "composite": {
         "raw": -0.315,
-        "adjusted": -0.217,
+        "adjusted": -0.228,
         "signal": "持有偏空",
-        "confidence": 0.217,
+        "confidence": 0.228,
         "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
       },
       "signal": "持有偏空",
-      "score": -0.217,
-      "confidence": 0.217,
+      "score": -0.228,
+      "confidence": 0.228,
       "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
     },
     {
@@ -283,14 +283,14 @@
       },
       "composite": {
         "raw": -0.229,
-        "adjusted": -0.158,
+        "adjusted": -0.165,
         "signal": "持有偏空",
-        "confidence": 0.158,
+        "confidence": 0.165,
         "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
       },
       "signal": "持有偏空",
-      "score": -0.158,
-      "confidence": 0.158,
+      "score": -0.165,
+      "confidence": 0.165,
       "action_tip": "信号偏空但不强：降低仓位，反弹至压力位可考虑减仓（宏观风险较高，建议控制整体仓位）"
     }
   ]
